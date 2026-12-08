@@ -1,0 +1,94 @@
+{
+  "id": "logic-07",
+  "set": "logic",
+  "setTitle": "Logic & Logic Gates",
+  "number": 7,
+  "title": "Worksheet 7: AND vs OR in Everyday Rules",
+  "topic": "AND vs OR in Everyday Rules",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "Everyday rules often hide an AND or an OR, and spotting which one makes a big difference. Read this rule: \"You may go to recess if you finished your work AND you returned your library book.\" Both conditions must be true, so a student who finished but forgot the book stays inside. Now compare: \"You get a sticker if you finished your work OR you helped clean up.\" Only one condition needs to be true, so a student who helped clean up but did not finish still gets a sticker, and a student who did both also gets one. A quick test is to ask, \"What happens when only one condition is true?\" If the answer is no, the rule is AND. If the answer is yes, the rule is OR. Be careful with everyday speech, because people sometimes say \"or\" when they mean only one choice, as in \"soup or salad,\" which means you cannot have both. In logic, OR always includes the case where both are true.",
+  "questions": [
+    {
+      "text": "In the recess rule, how many of the conditions must be true?",
+      "correct": "Both of them",
+      "distractors": [
+        "Only one of them",
+        "Neither of them",
+        "Only the library book condition"
+      ],
+      "order": [
+        "c",
+        "d2",
+        "d0",
+        "d1"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "In the sticker rule, does a student who helped clean up but did not finish get a sticker?",
+      "correct": "Yes, because only one condition needs to be true",
+      "distractors": [
+        "No, because both conditions must be true",
+        "No, because finishing work is the main condition",
+        "Yes, but only if they also returned a library book"
+      ],
+      "order": [
+        "d0",
+        "d2",
+        "d1",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "What quick test does the paragraph suggest for telling AND from OR?",
+      "correct": "Ask what happens when only one condition is true",
+      "distractors": [
+        "Ask what happens when both conditions are false",
+        "Count the words in the rule",
+        "Check whether the rule mentions a sticker"
+      ],
+      "order": [
+        "d2",
+        "c",
+        "d1",
+        "d0"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "A rule says, \"The pool is open if it is a weekday AND a lifeguard is on duty.\" It is a weekday, but no lifeguard is on duty. Is the pool open?",
+      "correct": "No, because AND needs both conditions true and the lifeguard condition is false",
+      "distractors": [
+        "Yes, because one condition is true",
+        "Yes, because being a weekday matters more",
+        "It cannot be decided from the rule"
+      ],
+      "order": [
+        "d0",
+        "d1",
+        "c",
+        "d2"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "A logic rule says, \"The bus pass works if you are a student OR you are over 65.\" A person is both a student and over 65. Using the paragraph, what is true?",
+      "correct": "The pass works, because logic OR always includes the case where both conditions are true",
+      "distractors": [
+        "The pass does not work, because OR means only one choice, as in soup or salad",
+        "The pass works only if the person shows two separate passes",
+        "The pass does not work, because having both conditions turns the rule into an AND rule"
+      ],
+      "order": [
+        "d1",
+        "c",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "B"
+    }
+  ]
+}

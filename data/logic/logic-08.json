@@ -1,0 +1,94 @@
+{
+  "id": "logic-08",
+  "set": "logic",
+  "setTitle": "Logic & Logic Gates",
+  "number": 8,
+  "title": "Worksheet 8: Combining Gates: A AND NOT B",
+  "topic": "Combining Gates: A AND NOT B",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "Gates can be connected so that the output of one gate becomes an input of another. A common combination is A AND NOT B. To build it, input B goes first through a NOT gate, and the NOT gate's output goes into an AND gate together with input A. The AND gate needs both of its inputs on, which means A must be on and B must be off. Working through all four rows: A off and B off gives off, because A is off. A off and B on gives off. A on and B off gives on, because the NOT turns B's off into on. A on and B on gives off, because the NOT turns B's on into off. So the output column reads off, off, on, off. A frequent mistake is to forget the NOT gate, which leaves a plain AND gate whose column reads off, off, off, on. A real example is a fan that should run when the room is hot and the window is not open.",
+  "questions": [
+    {
+      "text": "In A AND NOT B, what happens to input B first?",
+      "correct": "It goes through a NOT gate",
+      "distractors": [
+        "It goes straight into the bulb",
+        "It goes through a second AND gate",
+        "It is not used at all"
+      ],
+      "order": [
+        "d0",
+        "d2",
+        "d1",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "What does the output column for A AND NOT B read, in the order 00, 01, 10, 11?",
+      "correct": "Off, off, on, off",
+      "distractors": [
+        "Off, off, off, on",
+        "Off, on, on, on",
+        "On, on, off, on"
+      ],
+      "order": [
+        "d2",
+        "d1",
+        "c",
+        "d0"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "According to the paragraph, what happens if you forget the NOT gate?",
+      "correct": "You are left with a plain AND gate whose column reads off, off, off, on",
+      "distractors": [
+        "The circuit becomes an OR gate",
+        "The bulb never lights",
+        "The output column stays exactly the same"
+      ],
+      "order": [
+        "c",
+        "d0",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "The fan runs when the room is hot (A) AND NOT the window is open (B). The room is hot and the window is open. What does the fan do?",
+      "correct": "It stays off, because the window being open makes NOT B off",
+      "distractors": [
+        "It runs, because the room is hot",
+        "It runs, because one input on is enough",
+        "It runs at half speed"
+      ],
+      "order": [
+        "d1",
+        "c",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "A student builds A AND NOT B, but the bulb lights only when both switches are on. What most likely went wrong?",
+      "correct": "The NOT gate was left out, because only a plain AND lights with both on, while A AND NOT B should light only when A is on and B is off",
+      "distractors": [
+        "Nothing went wrong, because A AND NOT B should light when both switches are on",
+        "The student used an OR gate, because an OR gate lights only when both switches are on",
+        "The NOT gate was put on A instead of B, because that version lights only when both are on"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "c",
+        "d1"
+      ],
+      "correctLetter": "C"
+    }
+  ]
+}

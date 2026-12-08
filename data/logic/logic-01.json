@@ -1,0 +1,94 @@
+{
+  "id": "logic-01",
+  "set": "logic",
+  "setTitle": "Logic & Logic Gates",
+  "number": 1,
+  "title": "Worksheet 1: True and False: Boolean Statements",
+  "topic": "True and False: Boolean Statements",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "In logic, a Boolean statement is a sentence that can only be true or false, with nothing in between. \"The light is on\" is a Boolean statement, because at any moment it is either true or false. A question like \"Is it sunny?\" or a command like \"Close the door\" is not a Boolean statement, because neither one can be true or false. An opinion such as \"Pizza is the best food\" is not one either, since people can disagree and no test can settle it. Boolean statements are named after George Boole, a mathematician who studied how true and false statements combine. Computers depend on them, because every decision a computer makes comes down to checking whether something is true or false. For example, a game might check the statement \"the player's score is greater than 100.\" If the score is 150, the statement is true and the game shows a prize. If the score is 80, the statement is false and no prize appears. The same statement can be true at one moment and false at another, but it is never both at once.",
+  "questions": [
+    {
+      "text": "According to the paragraph, a Boolean statement is:",
+      "correct": "A sentence that can only be true or false",
+      "distractors": [
+        "Any sentence that asks a question",
+        "A sentence that can be partly true and partly false",
+        "A command that tells a computer what to do"
+      ],
+      "order": [
+        "d1",
+        "c",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "Which of these is given in the paragraph as an example of a Boolean statement?",
+      "correct": "\"The light is on\"",
+      "distractors": [
+        "\"Is it sunny?\"",
+        "\"Close the door\"",
+        "\"Pizza is the best food\""
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "d1",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "Boolean statements are named after:",
+      "correct": "George Boole, a mathematician",
+      "distractors": [
+        "A computer company called Boolean",
+        "The first video game with a prize",
+        "A light bulb inventor"
+      ],
+      "order": [
+        "c",
+        "d0",
+        "d2",
+        "d1"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "A game checks the statement \"the player's score is greater than 100.\" A player's score is exactly 100. Using the paragraph's example, what happens?",
+      "correct": "The statement is false, because 100 is not greater than 100, so no prize appears",
+      "distractors": [
+        "The statement is true, because 100 is close enough, so the prize appears",
+        "The statement is both true and false at once",
+        "The statement stops being a Boolean statement when the score is 100"
+      ],
+      "order": [
+        "d2",
+        "d1",
+        "c",
+        "d0"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "Why is \"This movie is longer than two hours\" a Boolean statement while \"This movie is boring\" is not?",
+      "correct": "The first can be checked and is either true or false, while the second is an opinion that people can disagree on with no test to settle it",
+      "distractors": [
+        "The first is a question, while the second is a statement",
+        "The second is a command, and commands cannot be true or false",
+        "The second could be true at one moment and false at another, which Boolean statements never are"
+      ],
+      "order": [
+        "c",
+        "d0",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "A"
+    }
+  ]
+}

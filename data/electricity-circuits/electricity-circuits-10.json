@@ -1,0 +1,94 @@
+{
+  "id": "electricity-circuits-10",
+  "set": "electricity-circuits",
+  "setTitle": "Electricity & Circuits",
+  "number": 10,
+  "title": "Worksheet 10: LEDs and Polarity",
+  "topic": "LEDs and Polarity",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "An LED, short for light-emitting diode, is a part that gives off light when current flows through it. Unlike a resistor, an LED has polarity, which means it only works when it is connected the right way around. Current can flow through an LED in only one direction: in through the anode, the positive (+) leg, and out through the cathode, the negative (-) leg. On a real LED and in TinkerCAD, the anode is the longer leg, and TinkerCAD draws it bent. If an LED is placed backwards, it blocks the current, so it stays dark and no current flows anywhere in that loop. An LED also needs a resistor in the same loop. An LED by itself does very little to limit current, so connecting it straight to a 9V battery would let far too much current through and burn it out. With a 470 ohm resistor in the loop, the current is about 15 mA, a safe amount that makes the LED glow nicely.",
+  "questions": [
+    {
+      "text": "LED is short for:",
+      "correct": "Light-emitting diode",
+      "distractors": [
+        "Low-energy device",
+        "Long electric dial",
+        "Light electron detector"
+      ],
+      "order": [
+        "d1",
+        "d2",
+        "c",
+        "d0"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "According to the paragraph, the anode of an LED is:",
+      "correct": "The longer leg, which is the positive (+) side",
+      "distractors": [
+        "The shorter leg, which is the negative (-) side",
+        "The middle leg between the other two",
+        "The plastic dome on top"
+      ],
+      "order": [
+        "d2",
+        "c",
+        "d0",
+        "d1"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "Why does an LED need a resistor in its loop?",
+      "correct": "Without one, far too much current would flow and burn the LED out",
+      "distractors": [
+        "The resistor gives the LED its color",
+        "The resistor stores extra electrons for later",
+        "LEDs only need resistors when they are placed backwards"
+      ],
+      "order": [
+        "c",
+        "d0",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "In TinkerCAD, an LED and a resistor are in a loop with a 9V battery. All the wires are connected, but the LED stays dark. Based on the paragraph, what is the most likely problem?",
+      "correct": "The LED is backwards, with its bent leg toward the negative side, so it blocks the current",
+      "distractors": [
+        "The resistor is backwards, because resistors also only work one way",
+        "The resistor is blocking the LED, because LEDs work best with no resistor",
+        "The LED only makes light when current goes in through the cathode"
+      ],
+      "order": [
+        "d1",
+        "d2",
+        "d0",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "A student flips a dark LED around, it lights up, and the meter now reads about 15 mA. What did the meter most likely read before the flip, and why?",
+      "correct": "About 0 mA, because a backwards LED blocks the current, so no current flowed anywhere in the loop",
+      "distractors": [
+        "About 15 mA, because current still flowed but the LED just did not light",
+        "About 30 mA, because the blocked current built up in the wires",
+        "About 7 mA, because a backwards LED lets half of the current through"
+      ],
+      "order": [
+        "d2",
+        "c",
+        "d0",
+        "d1"
+      ],
+      "correctLetter": "B"
+    }
+  ]
+}

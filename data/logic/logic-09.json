@@ -1,0 +1,94 @@
+{
+  "id": "logic-09",
+  "set": "logic",
+  "setTitle": "Logic & Logic Gates",
+  "number": 9,
+  "title": "Worksheet 9: Three Inputs and the Eight-Row Pattern",
+  "topic": "Three Inputs and the Eight-Row Pattern",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "Gates can have more than two inputs. With three inputs, A, B and C, each input can be on or off, so the number of combinations is 2 times 2 times 2, which is 8. That means a three-input truth table has eight rows. The pattern is that the number of rows doubles with each input you add: one input gives 2 rows, two inputs give 4, three give 8, and four give 16. To list every row without missing any, count in binary from 000 to 111: 000, 001, 010, 011, 100, 101, 110, 111. A three-input AND gate is on in only one row, 111, when all three inputs are on. A three-input OR gate is off in only one row, 000, when all three inputs are off, and it is on in the other seven. For example, a three-input AND gate could control a ride that starts only when the lap bar is down, the gate is shut and the operator presses go.",
+  "questions": [
+    {
+      "text": "How many rows does a truth table with three inputs have?",
+      "correct": "Eight",
+      "distractors": [
+        "Three",
+        "Four",
+        "Six"
+      ],
+      "order": [
+        "d2",
+        "c",
+        "d1",
+        "d0"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "What pattern does the paragraph describe for the number of rows?",
+      "correct": "It doubles with each input you add",
+      "distractors": [
+        "It goes up by one with each input you add",
+        "It stays at four no matter how many inputs",
+        "It goes up by two with each input you add"
+      ],
+      "order": [
+        "c",
+        "d0",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "In which row is a three-input AND gate on?",
+      "correct": "Only in row 111, when all three inputs are on",
+      "distractors": [
+        "Only in row 000, when all three inputs are off",
+        "In every row except 000",
+        "In any row with at least one input on"
+      ],
+      "order": [
+        "d1",
+        "d2",
+        "c",
+        "d0"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "Using the doubling pattern, how many rows would a truth table with five inputs have?",
+      "correct": "32",
+      "distractors": [
+        "10",
+        "20",
+        "25"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "d1",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "A four-input OR gate is built. How many rows of its truth table give on?",
+      "correct": "15, because four inputs give 16 rows and only the row with every input off gives off",
+      "distractors": [
+        "1, because only the row with every input on gives on",
+        "8, because exactly half of the rows are on",
+        "4, because there is one on row for each input"
+      ],
+      "order": [
+        "c",
+        "d0",
+        "d2",
+        "d1"
+      ],
+      "correctLetter": "A"
+    }
+  ]
+}

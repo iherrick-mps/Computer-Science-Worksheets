@@ -1,0 +1,94 @@
+{
+  "id": "electricity-circuits-14",
+  "set": "electricity-circuits",
+  "setTitle": "Electricity & Circuits",
+  "number": 14,
+  "title": "Worksheet 14: Alessandro Volta and the First Battery",
+  "topic": "Alessandro Volta and the First Battery",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "Alessandro Volta was an Italian scientist who built the first true battery in 1800. Before his invention, scientists could make electricity only in quick sparks, such as by rubbing materials together, and they had no way to make a steady flow of current. Volta stacked thin discs of two different metals, zinc and copper, in a tall pile, with a piece of cloth or cardboard soaked in salt water between each pair. This stack, called the voltaic pile, produced a steady current through a wire connected from its top to its bottom. Volta also found that making the pile taller, with more pairs of discs, gave a stronger push. His work grew out of a disagreement with another scientist, Luigi Galvani, who believed the twitching of frog legs in his experiments came from a special \"animal electricity.\" Volta argued that the electricity came from two different metals touching the wet frog tissue, and he built the pile partly to prove it. Today the unit of voltage, the volt, is named in his honor.",
+  "questions": [
+    {
+      "text": "In what year did Volta build the first true battery?",
+      "correct": "1800",
+      "distractors": [
+        "1700",
+        "1900",
+        "1850"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "c",
+        "d1"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "What was the voltaic pile made of?",
+      "correct": "Discs of zinc and copper, with salt-water-soaked cloth or cardboard between each pair",
+      "distractors": [
+        "Glass rods rubbed with wool",
+        "Frog legs stacked in a jar",
+        "Plastic discs separated by dry paper"
+      ],
+      "order": [
+        "d0",
+        "d1",
+        "d2",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "Which unit is named in Volta's honor?",
+      "correct": "The volt",
+      "distractors": [
+        "The ohm",
+        "The amp",
+        "The watt"
+      ],
+      "order": [
+        "c",
+        "d1",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "Suppose Volta built one pile with 20 pairs of discs and another with 40 pairs. Based on the paragraph, which would give the stronger push?",
+      "correct": "The 40-pair pile, because more pairs of discs give a stronger push",
+      "distractors": [
+        "The 20-pair pile, because shorter piles waste less energy",
+        "Both the same, because they use the same two metals",
+        "Neither, because a pile only works with frog tissue in it"
+      ],
+      "order": [
+        "d2",
+        "c",
+        "d0",
+        "d1"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "Why did the voltaic pile make a strong argument against Galvani's idea of \"animal electricity\"?",
+      "correct": "It made a steady current from metals and salt water with no animal at all, supporting Volta's idea that the metals were the source",
+      "distractors": [
+        "It used frog legs, which proved that animals make electricity",
+        "It made only quick sparks, just like rubbing materials together",
+        "It proved Galvani right, because salt water is like the inside of a frog"
+      ],
+      "order": [
+        "d0",
+        "c",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "B"
+    }
+  ]
+}

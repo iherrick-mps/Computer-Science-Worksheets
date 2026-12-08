@@ -1,0 +1,94 @@
+{
+  "id": "electricity-circuits-15",
+  "set": "electricity-circuits",
+  "setTitle": "Electricity & Circuits",
+  "number": 15,
+  "title": "Worksheet 15: Electrical Safety in the Lab",
+  "topic": "Electrical Safety in the Lab",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "Electricity is useful and dangerous at the same time, so labs follow safety rules. The 9V batteries used in class are low voltage, but they can still cause harm: a short circuit, such as a wire connecting the two terminals directly, can make a battery and wire hot enough to burn fingers or melt plastic. Wall outlets are far more dangerous. In the United States they provide about 120 volts, more than thirteen times the push of a 9V battery, which is enough to send a harmful current through a human body. Good lab habits include building and changing circuits only while the battery is disconnected, checking for shorts before connecting power, always using a resistor with an LED, keeping water and drinks away from circuits, and disconnecting the battery right away if any part gets hot, smells like burning plastic or starts to smoke. Practicing in a simulator such as TinkerCAD first is a smart step, because a mistake there damages only a picture, not a real battery or a finger.",
+  "questions": [
+    {
+      "text": "About how many volts does a wall outlet in the United States provide?",
+      "correct": "About 120 volts",
+      "distractors": [
+        "About 9 volts",
+        "About 1.5 volts",
+        "About 470 volts"
+      ],
+      "order": [
+        "d0",
+        "d1",
+        "d2",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "According to the paragraph, when should you build or change a circuit?",
+      "correct": "Only while the battery is disconnected",
+      "distractors": [
+        "While the power is on, so you can see what changes",
+        "Only after the battery feels warm",
+        "Any time, as long as the LED is lit"
+      ],
+      "order": [
+        "d1",
+        "c",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "Why is practicing in TinkerCAD first a smart step?",
+      "correct": "A mistake there damages only a picture, not a real battery or a finger",
+      "distractors": [
+        "TinkerCAD circuits use 120 volts",
+        "TinkerCAD makes real batteries last longer",
+        "TinkerCAD does not allow short circuits to be built"
+      ],
+      "order": [
+        "c",
+        "d2",
+        "d0",
+        "d1"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "During a lab, a resistor in a student's circuit starts to smell like burning plastic. Based on the paragraph, what should the student do first?",
+      "correct": "Disconnect the battery right away",
+      "distractors": [
+        "Add a second LED to use up the extra current",
+        "Pour water on it to cool it down",
+        "Keep going and measure the current first"
+      ],
+      "order": [
+        "d0",
+        "d1",
+        "c",
+        "d2"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "A student says, \"9V batteries are safe, so I don't need to check for shorts.\" Which response best fits the paragraph?",
+      "correct": "Not true: 9V is low voltage, but a short can still heat a battery and wire enough to burn fingers or melt plastic",
+      "distractors": [
+        "True: only wall outlets can ever cause harm",
+        "Not true, because a 9V battery is more dangerous than a wall outlet",
+        "True, as long as there is a resistor somewhere else on the board"
+      ],
+      "order": [
+        "d1",
+        "d2",
+        "c",
+        "d0"
+      ],
+      "correctLetter": "C"
+    }
+  ]
+}

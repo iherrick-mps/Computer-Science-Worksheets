@@ -1,0 +1,94 @@
+{
+  "id": "electricity-circuits-05",
+  "set": "electricity-circuits",
+  "setTitle": "Electricity & Circuits",
+  "number": 5,
+  "title": "Worksheet 5: More Resistance, Less Current (Ohm's Law Without the Math)",
+  "topic": "More Resistance, Less Current (Ohm's Law Without the Math)",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "Resistance and current are connected, but many people get the connection backwards. When the voltage stays the same, more resistance means less current, and less resistance means more current. Scientists call this an inverse relationship: as one goes up, the other goes down. It is not a proportional relationship, which would mean both go up together. This rule is part of Ohm's Law, and a handy rule of thumb is that doubling the resistance cuts the current to about half. For example, with a 9V battery, a 470 ohm resistor and an LED, the TinkerCAD meter reads about 15 mA. If a student swaps in a resistor of about 940 ohms, roughly double, the current drops to about half, near 7 or 8 mA, and the LED glows dimmer. If the student swaps in a smaller resistor instead, the current rises and the LED glows brighter. Think of the hose again: pinching it harder lets less water through, not more.",
+  "questions": [
+    {
+      "text": "When the voltage stays the same, more resistance means:",
+      "correct": "Less current",
+      "distractors": [
+        "More current",
+        "Exactly the same current",
+        "More voltage"
+      ],
+      "order": [
+        "d2",
+        "c",
+        "d0",
+        "d1"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "The paragraph says resistance and current have:",
+      "correct": "An inverse relationship",
+      "distractors": [
+        "A proportional relationship",
+        "An equal relationship",
+        "No relationship at all"
+      ],
+      "order": [
+        "d0",
+        "d1",
+        "d2",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "With a 9V battery, a 470 ohm resistor and an LED, the TinkerCAD meter reads about:",
+      "correct": "15 mA",
+      "distractors": [
+        "470 mA",
+        "30 mA",
+        "9 mA"
+      ],
+      "order": [
+        "c",
+        "d1",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "A student starts with the 470 ohm resistor (about 15 mA) and swaps in a resistor of about 235 ohms, roughly half as much. Using the paragraph's rule, what should happen?",
+      "correct": "The current rises to roughly 30 mA and the LED glows brighter",
+      "distractors": [
+        "The current drops to about 7 mA and the LED glows dimmer",
+        "The current stays at 15 mA, because the battery did not change",
+        "The current drops to 0, because the resistor is too small"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "c",
+        "d1"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "A student's lab notes say, \"Current and resistance are proportional: my 1,000 ohm resistor should give more current than my 470 ohm resistor.\" Which evaluation best fits the paragraph?",
+      "correct": "The notes are wrong, because the two are inversely related, so the 1,000 ohm resistor should give less current",
+      "distractors": [
+        "The notes are right, because a bigger number of ohms always means a bigger number of milliamps",
+        "The notes are wrong only about units, because ohms and milliamps are the same thing",
+        "The notes cannot be checked, because the paragraph never compares two different resistors"
+      ],
+      "order": [
+        "d0",
+        "d1",
+        "c",
+        "d2"
+      ],
+      "correctLetter": "C"
+    }
+  ]
+}

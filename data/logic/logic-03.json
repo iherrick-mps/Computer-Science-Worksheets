@@ -1,0 +1,94 @@
+{
+  "id": "logic-03",
+  "set": "logic",
+  "setTitle": "Logic & Logic Gates",
+  "number": 3,
+  "title": "Worksheet 3: The NOT Gate",
+  "topic": "The NOT Gate",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "A logic gate is a small part of a circuit that takes one or more inputs and produces an output by following a rule. The simplest gate is the NOT gate, also called an inverter. It has only one input and one output, and its rule is to flip the input to the opposite value. If the input is on, the output is off. If the input is off, the output is on. So its whole truth table is just two rows: 0 gives 1, and 1 gives 0. In logic.ly, if you wire a switch into a NOT gate and the gate into a bulb, the bulb glows while the switch is off and goes dark when you turn the switch on, which surprises many students at first. A real use is a night light, which should glow when the room is not bright. If you put two NOT gates in a row, the second one flips the value back, so the final output matches the original input.",
+  "questions": [
+    {
+      "text": "How many inputs does a NOT gate have?",
+      "correct": "One",
+      "distractors": [
+        "Two",
+        "Three",
+        "None"
+      ],
+      "order": [
+        "c",
+        "d0",
+        "d2",
+        "d1"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "What is another name for a NOT gate?",
+      "correct": "An inverter",
+      "distractors": [
+        "An adder",
+        "A booster",
+        "A repeater"
+      ],
+      "order": [
+        "d2",
+        "d1",
+        "c",
+        "d0"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "If the input to a NOT gate is on, what is the output?",
+      "correct": "Off",
+      "distractors": [
+        "On",
+        "Half on",
+        "The same as the input"
+      ],
+      "order": [
+        "d0",
+        "c",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "A switch is wired through three NOT gates in a row and then to a bulb. The switch is on. What does the bulb do?",
+      "correct": "It is dark, because three flips turn on into off, then on, then off again",
+      "distractors": [
+        "It glows, because NOT gates in a row always match the input",
+        "It glows, because three NOT gates cancel each other out completely",
+        "It blinks on and off, once for each gate"
+      ],
+      "order": [
+        "d1",
+        "d2",
+        "d0",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "A light sensor gives 1 when a room is bright and 0 when it is dark. Why would a night light put a NOT gate between the sensor and the lamp?",
+      "correct": "So the lamp is on exactly when the sensor is off, meaning it glows when the room is not bright",
+      "distractors": [
+        "So the lamp is on whenever the sensor is on, meaning it glows in a bright room",
+        "Because a NOT gate needs two inputs, the sensor and a switch",
+        "Because a NOT gate makes the lamp shine brighter than the sensor"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "c",
+        "d1"
+      ],
+      "correctLetter": "C"
+    }
+  ]
+}

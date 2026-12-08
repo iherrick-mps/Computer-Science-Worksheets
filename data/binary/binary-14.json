@@ -1,0 +1,94 @@
+{
+  "id": "binary-14",
+  "set": "binary",
+  "setTitle": "Binary: Counting Like a Computer",
+  "number": 14,
+  "title": "Worksheet 14: Binary All Around You (Text, Colors, Pixels)",
+  "topic": "Binary All Around You (Text, Colors, Pixels)",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "Everything a computer stores, including text, colors and pictures, is kept as binary. Text works by giving each letter a number. In a common code called ASCII, the capital letter A is 65, which as one byte is 01000001, and capital B is 66, or 01000010. So a word on your screen is really a row of bytes. Colors work by mixing red, green and blue light. Each of the three gets one byte, from 0 to 255, so one color uses 3 bytes. Pure red is red 255, green 0 and blue 0. White is all three at 255, and black is all three at 0. Programmers often write colors in hex, so pure red is FF0000, because FF means 255 and 00 means 0. A picture is a grid of tiny dots called pixels, and each pixel stores its own color. A small picture that is 10 pixels wide and 10 pixels tall has 100 pixels, and at 3 bytes per pixel it needs 300 bytes.",
+  "questions": [
+    {
+      "text": "In ASCII, what number stands for the capital letter A?",
+      "correct": "65",
+      "distractors": [
+        "1",
+        "10",
+        "255"
+      ],
+      "order": [
+        "d2",
+        "c",
+        "d0",
+        "d1"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "How many bytes does one color use?",
+      "correct": "3, one each for red, green and blue",
+      "distractors": [
+        "1",
+        "8",
+        "255"
+      ],
+      "order": [
+        "d0",
+        "d1",
+        "d2",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "According to the paragraph, what is a pixel?",
+      "correct": "One of the tiny dots that make up a picture",
+      "distractors": [
+        "A letter stored as a number",
+        "A group of 8 bits",
+        "A single hex digit"
+      ],
+      "order": [
+        "d1",
+        "d2",
+        "c",
+        "d0"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "In ASCII, capital C comes right after B and is one more than B. Which byte stores C?",
+      "correct": "01000011, because C is 67 = 64 + 2 + 1, so the 64s place, the 2s place and the 1s place are on",
+      "distractors": [
+        "01000010, because C is 66",
+        "11000010, because the byte is read starting from the right",
+        "01000100, because the 64s place and the 4s place are on"
+      ],
+      "order": [
+        "c",
+        "d2",
+        "d0",
+        "d1"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "A picture is 20 pixels wide and 10 pixels tall. Using the paragraph, how many bytes does it need to store its colors, and why?",
+      "correct": "600 bytes, because 20 x 10 = 200 pixels, and each pixel's color uses 3 bytes",
+      "distractors": [
+        "200 bytes, because each pixel uses one byte",
+        "30 bytes, because 20 + 10 = 30",
+        "90 bytes, because 20 + 10 = 30 and each color uses 3 bytes"
+      ],
+      "order": [
+        "c",
+        "d0",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "A"
+    }
+  ]
+}

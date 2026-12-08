@@ -1,0 +1,94 @@
+{
+  "id": "electricity-circuits-04",
+  "set": "electricity-circuits",
+  "setTitle": "Electricity & Circuits",
+  "number": 4,
+  "title": "Worksheet 4: Resistance: Pinching the Hose",
+  "topic": "Resistance: Pinching the Hose",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "Resistance is how much a part of a circuit makes it harder for electric charge to flow. It is measured in ohms, written with the Greek symbol \u03a9. In the hose comparison, a resistor is like pinching the hose: the pinch does not destroy any water, but less water gets through each second. A resistor works the same way. It does not use up electrons, and it does not turn electrons into heat. The same electrons that enter one end of a resistor leave the other end. What the resistor does change is energy: as charge squeezes through, some of the electrical energy becomes heat, which is why a resistor can feel warm. Resistors come in many sizes, and a larger number of ohms means a tighter pinch. A 100 \u03a9 resistor pinches only a little, a 470 \u03a9 resistor pinches more, and a 10,000 \u03a9 resistor pinches a lot. In TinkerCAD, students place a resistor in the loop with an LED to protect the LED from too much current.",
+  "questions": [
+    {
+      "text": "According to the paragraph, resistance is:",
+      "correct": "How much a part makes it harder for charge to flow",
+      "distractors": [
+        "The push that a battery gives",
+        "How many electrons a part destroys",
+        "How bright an LED glows"
+      ],
+      "order": [
+        "c",
+        "d1",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "Resistance is measured in:",
+      "correct": "Ohms (\u03a9)",
+      "distractors": [
+        "Volts",
+        "Milliamps",
+        "Amps"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "c",
+        "d1"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "In the hose comparison, a resistor is like:",
+      "correct": "Pinching the hose",
+      "distractors": [
+        "Turning up the water pressure",
+        "Adding a second hose",
+        "Cutting the hose in half"
+      ],
+      "order": [
+        "d0",
+        "d1",
+        "d2",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "A student has a 220 \u03a9 resistor and a 1,000 \u03a9 resistor. Based on the paragraph, which one makes it harder for charge to flow?",
+      "correct": "The 1,000 \u03a9 resistor, because a larger number of ohms means a tighter pinch",
+      "distractors": [
+        "The 220 \u03a9 resistor, because smaller numbers mean more resistance",
+        "Both the same, because all resistors pinch equally",
+        "Neither, because resistors only make heat and do not affect the flow"
+      ],
+      "order": [
+        "d1",
+        "c",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "A student says, \"The resistor gets warm because it eats some of the electrons and turns them into heat.\" Which correction best fits the paragraph?",
+      "correct": "Electrons are not used up; the same ones leave the resistor, but some electrical energy becomes heat as charge squeezes through",
+      "distractors": [
+        "The student is right, because the warmth proves some electrons were destroyed",
+        "The resistor gets warm because it stores extra electrons inside itself",
+        "The resistor gets warm because the battery sends heat through the wire instead of charge"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "d1",
+        "c"
+      ],
+      "correctLetter": "D"
+    }
+  ]
+}

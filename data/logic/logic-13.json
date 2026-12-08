@@ -1,0 +1,94 @@
+{
+  "id": "logic-13",
+  "set": "logic",
+  "setTitle": "Logic & Logic Gates",
+  "number": 13,
+  "title": "Worksheet 13: The Half Adder",
+  "topic": "The Half Adder",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "Logic gates can do arithmetic. In binary, each digit is 0 or 1, and adding two single digits gives these results: 0 + 0 = 0, 0 + 1 = 1, 1 + 0 = 1, and 1 + 1 = 10. That last answer is read \"one zero,\" not ten, and it means two in binary. It needs two digits, so the answer has a sum digit and a carry digit. For 1 + 1, the sum digit is 0 and the carry is 1. A half adder is a circuit that adds two bits, A and B, using two gates. The sum comes from an XOR gate, which is on when exactly one input is on. The carry comes from an AND gate, which is on only when both inputs are on. Checking the rows: both inputs off gives sum 0 and carry 0. One input on gives sum 1 and carry 0. Both inputs on gives sum 0 and carry 1. In logic.ly, students wire two switches to both gates and put a bulb on each output.",
+  "questions": [
+    {
+      "text": "What does a half adder add?",
+      "correct": "Two bits, A and B",
+      "distractors": [
+        "Three bits, A, B and C",
+        "Two ordinary numbers like 25 and 17",
+        "Only bits that are both off"
+      ],
+      "order": [
+        "d0",
+        "c",
+        "d2",
+        "d1"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "Which gate produces the sum in a half adder?",
+      "correct": "An XOR gate",
+      "distractors": [
+        "An AND gate",
+        "An OR gate",
+        "A NOT gate"
+      ],
+      "order": [
+        "d2",
+        "d1",
+        "d0",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "In binary, what is 1 + 1?",
+      "correct": "10, which means two",
+      "distractors": [
+        "2, written as a single digit",
+        "11, which means three",
+        "0, with nothing carried"
+      ],
+      "order": [
+        "d0",
+        "d1",
+        "c",
+        "d2"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "In a half adder, switch A is on and switch B is off. What do the two bulbs show?",
+      "correct": "The sum bulb is lit and the carry bulb is dark",
+      "distractors": [
+        "Both bulbs are lit",
+        "The sum bulb is dark and the carry bulb is lit",
+        "Both bulbs are dark"
+      ],
+      "order": [
+        "c",
+        "d1",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "Why could an OR gate not be used in place of the XOR gate for the sum?",
+      "correct": "Because OR gives on when both inputs are on, but 1 + 1 must have a sum digit of 0, which XOR gives",
+      "distractors": [
+        "Because OR is off when exactly one input is on",
+        "An OR gate would work just as well, since the sum and carry are always the same",
+        "Because an OR gate needs three inputs to work"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "d1",
+        "c"
+      ],
+      "correctLetter": "D"
+    }
+  ]
+}

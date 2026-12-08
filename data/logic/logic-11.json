@@ -1,0 +1,94 @@
+{
+  "id": "logic-11",
+  "set": "logic",
+  "setTitle": "Logic & Logic Gates",
+  "number": 11,
+  "title": "Worksheet 11: NAND and NOR",
+  "topic": "NAND and NOR",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "NAND and NOR are gates made by adding a NOT to the output of AND and OR. NAND means NOT AND: it gives the opposite of an AND gate. AND is on only when both inputs are on, so NAND is off only when both inputs are on and on in every other row. Its column, for the rows A,B = 00, 01, 10, 11, reads on, on, on, off. NOR means NOT OR: it gives the opposite of an OR gate. OR is off only when both inputs are off, so NOR is on only when both inputs are off. Its column reads on, off, off, off. In logic.ly you can build a NAND by wiring an AND gate into a NOT gate. NAND and NOR are special because each one alone can be used to build every other gate. For example, if you wire the same switch into both inputs of a NAND gate, it acts as a NOT gate: switch off gives on, and switch on gives off. Many chips are made mostly of NAND gates for this reason.",
+  "questions": [
+    {
+      "text": "What does NAND mean?",
+      "correct": "NOT AND",
+      "distractors": [
+        "NOT OR",
+        "AND plus OR",
+        "Exclusive AND"
+      ],
+      "order": [
+        "c",
+        "d1",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "When is a NOR gate on?",
+      "correct": "Only when both inputs are off",
+      "distractors": [
+        "Only when both inputs are on",
+        "When at least one input is on",
+        "When exactly one input is on"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "c",
+        "d1"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "According to the paragraph, how can you build a NAND gate in logic.ly?",
+      "correct": "By wiring an AND gate into a NOT gate",
+      "distractors": [
+        "By wiring an OR gate into a NOT gate",
+        "By wiring two switches straight to a bulb",
+        "By wiring a NOT gate into an OR gate"
+      ],
+      "order": [
+        "d0",
+        "d2",
+        "d1",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "A NOR gate has input A on and input B off. What is the output?",
+      "correct": "Off, because NOR is on only when both inputs are off",
+      "distractors": [
+        "On, because one input is on",
+        "On, because NOR is the opposite of AND",
+        "Half on, because the inputs disagree"
+      ],
+      "order": [
+        "d2",
+        "c",
+        "d1",
+        "d0"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "According to the paragraph, why are many chips made mostly of NAND gates?",
+      "correct": "Because NAND alone can be used to build every other gate, such as a NOT gate made by wiring one switch into both inputs",
+      "distractors": [
+        "Because a NAND gate is on in every row",
+        "Because a NAND gate has more rows than an AND gate",
+        "Because NAND and AND always give the same output"
+      ],
+      "order": [
+        "d0",
+        "d1",
+        "c",
+        "d2"
+      ],
+      "correctLetter": "C"
+    }
+  ]
+}

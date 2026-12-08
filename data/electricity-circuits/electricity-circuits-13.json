@@ -1,0 +1,94 @@
+{
+  "id": "electricity-circuits-13",
+  "set": "electricity-circuits",
+  "setTitle": "Electricity & Circuits",
+  "number": 13,
+  "title": "Worksheet 13: Batteries and Power",
+  "topic": "Batteries and Power",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "A battery is a package that stores energy in chemicals and releases it as electrical energy when it is part of a complete circuit. Inside, chemical reactions push charge out of one terminal, around the loop and back into the other. A battery is not a tank of electrons that drains out; the electrons that flow are already in the wires and parts. What runs out is the battery's chemical energy, and as the chemicals get used up, the battery's push gets weaker. Power is how fast electrical energy is being used, and it is measured in watts (W). More current at the same voltage means more power, so a circuit that draws more current drains its battery faster. For example, if one LED circuit draws 15 mA from a 9V battery and a second circuit draws 30 mA from an identical battery, the second battery will run down in roughly half the time. Small cells can also be stacked one after another to add their voltages: six 1.5 volt cells in a row make 9 volts, which is what is inside many 9V batteries.",
+  "questions": [
+    {
+      "text": "According to the paragraph, a battery stores energy in:",
+      "correct": "Chemicals",
+      "distractors": [
+        "A tank of electrons",
+        "Light",
+        "Its wires"
+      ],
+      "order": [
+        "d1",
+        "c",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "Power is measured in:",
+      "correct": "Watts (W)",
+      "distractors": [
+        "Ohms",
+        "Milliamps",
+        "Volts"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "c",
+        "d1"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "When a battery runs down, what actually runs out?",
+      "correct": "Its chemical energy",
+      "distractors": [
+        "Its electrons",
+        "Its wires",
+        "Its resistance"
+      ],
+      "order": [
+        "d0",
+        "d1",
+        "d2",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "Two identical 9V batteries run two circuits. One circuit draws 15 mA and the other draws 60 mA. Based on the paragraph, how long will the 60 mA battery last compared with the 15 mA one?",
+      "correct": "About one quarter as long, because it draws four times the current",
+      "distractors": [
+        "About four times as long",
+        "About the same time, because both batteries are 9 volts",
+        "About half as long"
+      ],
+      "order": [
+        "c",
+        "d1",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "A student says, \"My battery died because all its electrons flowed out into the LED and got used up.\" Which response best fits the paragraph?",
+      "correct": "Wrong: the electrons were already in the wires and are not used up; the battery's chemical energy ran out, so its push got weaker",
+      "distractors": [
+        "Right: a battery is a tank of electrons that slowly empties",
+        "Wrong: the battery died because the LED pushed extra electrons back and overfilled it",
+        "Right: that is why bigger currents drain batteries faster, since more electrons leave for good"
+      ],
+      "order": [
+        "c",
+        "d2",
+        "d0",
+        "d1"
+      ],
+      "correctLetter": "A"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "logic-05",
+  "set": "logic",
+  "setTitle": "Logic & Logic Gates",
+  "number": 5,
+  "title": "Worksheet 5: The OR Gate",
+  "topic": "The OR Gate",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "An OR gate also has two inputs, A and B, and one output, but its rule is generous: the output is on when at least one input is on. It does not need both. Its truth table has four rows. A off and B off gives off. A off and B on gives on. A on and B off gives on. A on and B on gives on. Three of the four rows turn the output on, and the only way to get off is for both inputs to be off. A common mistake is to think OR needs both inputs on, but that is the rule for AND, not OR. Another mistake is to think the output goes off when both inputs are on. In logic, OR with both inputs on still gives on. A car's inside light is a good example. It turns on if the driver's door is open or the passenger's door is open. If both doors are open, the light is still on. It goes dark only when every door is closed.",
+  "questions": [
+    {
+      "text": "What is the rule for an OR gate?",
+      "correct": "The output is on when at least one input is on",
+      "distractors": [
+        "The output is on only when both inputs are on",
+        "The output is on only when both inputs are off",
+        "The output is always the opposite of input A"
+      ],
+      "order": [
+        "d0",
+        "c",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "What is the only way to make an OR gate's output off?",
+      "correct": "Both inputs must be off",
+      "distractors": [
+        "Both inputs must be on",
+        "Input A must be on and input B off",
+        "Exactly one input must be on"
+      ],
+      "order": [
+        "c",
+        "d1",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "In the car example, what happens when both doors are open?",
+      "correct": "The light is still on",
+      "distractors": [
+        "The light goes dark",
+        "The light blinks",
+        "Only half the light turns on"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "d1",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "A doorbell rings when the front button (A) OR the back button (B) is pressed. Someone presses only the back button. What happens?",
+      "correct": "The bell rings",
+      "distractors": [
+        "The bell stays silent, because both buttons must be pressed",
+        "The bell stays silent, because B is the second input",
+        "The bell rings only after someone also presses the front button"
+      ],
+      "order": [
+        "d0",
+        "d2",
+        "c",
+        "d1"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "A student builds an OR circuit in logic.ly and sees the bulb is lit. The student says, \"That proves both switches are on.\" Is the student right?",
+      "correct": "No, because one switch on or both on would light the bulb; the lit bulb only proves at least one switch is on",
+      "distractors": [
+        "Yes, because an OR gate needs both inputs on",
+        "No, because both switches on would turn the bulb off",
+        "No, because a lit bulb shows that both switches are off"
+      ],
+      "order": [
+        "c",
+        "d2",
+        "d1",
+        "d0"
+      ],
+      "correctLetter": "A"
+    }
+  ]
+}

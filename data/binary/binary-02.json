@@ -1,0 +1,94 @@
+{
+  "id": "binary-02",
+  "set": "binary",
+  "setTitle": "Binary: Counting Like a Computer",
+  "number": 2,
+  "title": "Worksheet 2: Why Computers Use Only Two Digits",
+  "topic": "Why Computers Use Only Two Digits",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "Our everyday numbers use ten digits, 0 through 9, but computers use only two: 0 and 1. The reason is that a computer is built from millions of tiny electronic switches, and a switch is easiest to read when it has only two states, off or on. Off stands for 0 and on stands for 1. If a computer tried to use ten different levels of electricity for ten digits, a small change in power could make a 6 look like a 7, and the computer would make mistakes. With only two states, there is a big, clear difference between off and on, so the computer can tell them apart reliably. This two-digit system is called binary, a name that means having two parts. In the logic.ly counter, each of the 4 switches is either off or on. When the counter shows 1001, the display shows 9, because the 8s place and the 1s place are on, so 8 + 1 = 9.",
+  "questions": [
+    {
+      "text": "How many digits does binary use?",
+      "correct": "Two: 0 and 1",
+      "distractors": [
+        "Ten: 0 through 9",
+        "Four: one for each switch",
+        "Sixteen: 0 through F"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "c",
+        "d1"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "In binary, what does a switch that is on stand for?",
+      "correct": "1",
+      "distractors": [
+        "0",
+        "8",
+        "It depends on the color of the wire"
+      ],
+      "order": [
+        "c",
+        "d0",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "According to the paragraph, a computer is built from:",
+      "correct": "Millions of tiny electronic switches",
+      "distractors": [
+        "Ten-sided dials",
+        "Tiny calculators that use the digits 0 through 9",
+        "Light bulbs that show sixteen colors"
+      ],
+      "order": [
+        "d1",
+        "d2",
+        "d0",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "An engineer designs a machine whose switches use five different power levels to stand for the digits 0 to 4. Based on the paragraph, what problem is most likely?",
+      "correct": "A small change in power could make one digit look like another, so the machine would make mistakes",
+      "distractors": [
+        "It would use less electricity and never make mistakes",
+        "It would turn every switch on at the same time",
+        "It could only ever show the number 1001"
+      ],
+      "order": [
+        "d2",
+        "c",
+        "d0",
+        "d1"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "Which explanation best tells why binary works well for computers, according to the paragraph?",
+      "correct": "With only two states there is a big, clear difference between off and on, so each switch can be read reliably even if the power changes a little",
+      "distractors": [
+        "Two is the smallest number, so computers can only count up to two",
+        "The digits 0 and 1 are easier for people to write than other digits",
+        "Computers have exactly two switches inside them, one for 0 and one for 1"
+      ],
+      "order": [
+        "c",
+        "d0",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "A"
+    }
+  ]
+}

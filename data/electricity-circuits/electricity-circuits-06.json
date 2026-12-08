@@ -1,0 +1,94 @@
+{
+  "id": "electricity-circuits-06",
+  "set": "electricity-circuits",
+  "setTitle": "Electricity & Circuits",
+  "number": 6,
+  "title": "Worksheet 6: What a Circuit Needs",
+  "topic": "What a Circuit Needs",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "A circuit is a complete, closed loop that electric charge can travel around. Every working circuit needs three things: a source of voltage, such as a battery, to push the charge; a path of conductors, such as wires, that leads out of one battery terminal and back into the other; and a load, which is a part that uses the electrical energy, such as an LED, a motor or a buzzer. If the loop has a gap anywhere, it is called an open circuit, and no current flows at all, not even in the parts that come before the gap. A switch works by making that gap on purpose: when the switch is off, the loop is open, and when it is on, the loop is closed. In TinkerCAD, a simple working circuit might be a 9V battery, a resistor and an LED in one loop, with a wire from the battery's positive terminal to the resistor, the resistor to the LED, and the LED back to the negative terminal.",
+  "questions": [
+    {
+      "text": "According to the paragraph, a circuit is:",
+      "correct": "A complete, closed loop that charge can travel around",
+      "distractors": [
+        "Any single piece of wire",
+        "A battery sitting by itself",
+        "A part that gives off light"
+      ],
+      "order": [
+        "d0",
+        "d1",
+        "c",
+        "d2"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "What three things does every working circuit need?",
+      "correct": "A voltage source, a path of conductors and a load",
+      "distractors": [
+        "A switch, a resistor and a meter",
+        "Two batteries and a light",
+        "A wire, a plastic case and a fuse"
+      ],
+      "order": [
+        "c",
+        "d1",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "An open circuit is:",
+      "correct": "A loop with a gap, so no current flows",
+      "distractors": [
+        "A loop working at full power",
+        "A circuit with extra batteries",
+        "A circuit that is turned on"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "d1",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "In TinkerCAD, a student accidentally deletes the wire from the LED back to the battery's negative terminal. Based on the paragraph, what happens?",
+      "correct": "Nothing works, because the loop is now open and no current flows anywhere in it",
+      "distractors": [
+        "The LED goes out, but current still flows through the resistor",
+        "The LED glows brighter, because current has fewer parts to pass through",
+        "Only the battery's positive terminal keeps sending current"
+      ],
+      "order": [
+        "d0",
+        "c",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "A flashlight has a battery, wires and a bulb all connected, but it stays dark while its switch is off. Which explanation best fits the paragraph?",
+      "correct": "The switch has made a gap, so the loop is open and no current flows even though all three needed parts are there",
+      "distractors": [
+        "The flashlight is missing a load, because a bulb does not count as a load",
+        "The battery has no voltage while the switch is off",
+        "Current flows up to the switch and stops there, but it is not enough to light the bulb"
+      ],
+      "order": [
+        "c",
+        "d1",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "A"
+    }
+  ]
+}

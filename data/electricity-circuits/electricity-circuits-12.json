@@ -1,0 +1,94 @@
+{
+  "id": "electricity-circuits-12",
+  "set": "electricity-circuits",
+  "setTitle": "Electricity & Circuits",
+  "number": 12,
+  "title": "Worksheet 12: Breadboards: How the Rows Connect",
+  "topic": "Breadboards: How the Rows Connect",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "A breadboard is a board full of small holes that lets you build circuits without soldering, by pushing the legs of parts into the holes. Under the holes are hidden metal strips that connect certain holes together. In the main area, the holes are arranged in numbered rows of five, such as holes a through e in row 10, and all five of those holes are connected to each other. The five holes on the other side of the center gap, f through j, form a separate group that is not connected to a through e. The long strips along the edges, called power rails and marked with + and - lines, run along the length of the board, so they are handy for connecting the battery. A common mistake is placing both legs of a part in the same row of five. Because that row already connects them, the current skips the part, like a short around it. In TinkerCAD you can hover over a hole to see which other holes are connected to it.",
+  "questions": [
+    {
+      "text": "According to the paragraph, a breadboard lets you:",
+      "correct": "Build circuits without soldering",
+      "distractors": [
+        "Store extra electrons for later",
+        "Measure current without a meter",
+        "Charge a battery"
+      ],
+      "order": [
+        "c",
+        "d0",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "Holes a through e in row 10 are:",
+      "correct": "All connected to each other",
+      "distractors": [
+        "Not connected to each other at all",
+        "Connected to holes a through e in row 11",
+        "Connected to holes f through j in row 10"
+      ],
+      "order": [
+        "d1",
+        "d2",
+        "d0",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "The power rails are:",
+      "correct": "Long strips along the edges, marked + and -, that run along the board",
+      "distractors": [
+        "The five holes in each numbered row",
+        "The center gap down the middle",
+        "The legs of the LED"
+      ],
+      "order": [
+        "d2",
+        "c",
+        "d0",
+        "d1"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "A student puts one resistor leg in hole 12c and the other in hole 15c, then puts one LED leg in hole 15a. Based on the paragraph, are the resistor and the LED connected?",
+      "correct": "Yes, because 15a and 15c are in the same row of five, which is connected underneath",
+      "distractors": [
+        "No, because a and c are different letters",
+        "No, because parts can only connect through the power rails",
+        "Yes, but only because both legs are on the same side of the board as row 12"
+      ],
+      "order": [
+        "d0",
+        "d1",
+        "c",
+        "d2"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "A student plugs an LED's two legs into holes 20b and 20d, then connects everything else correctly. The LED stays dark. Which explanation best fits the paragraph?",
+      "correct": "Both legs are in the same connected row, so the current skips through the hidden strip instead of through the LED",
+      "distractors": [
+        "The LED is backwards, because b comes before d in the alphabet",
+        "Row 20 is too far from the power rails, so it is not connected to anything",
+        "Holes a through e never connect to anything, so the legs needed to be in f through j"
+      ],
+      "order": [
+        "d1",
+        "d2",
+        "d0",
+        "c"
+      ],
+      "correctLetter": "D"
+    }
+  ]
+}

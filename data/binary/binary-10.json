@@ -1,0 +1,94 @@
+{
+  "id": "binary-10",
+  "set": "binary",
+  "setTitle": "Binary: Counting Like a Computer",
+  "number": 10,
+  "title": "Worksheet 10: Hexadecimal: Digits A to F",
+  "topic": "Hexadecimal: Digits A to F",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "Hexadecimal, or hex for short, is a number system that uses sixteen digits. The first ten are the usual 0 through 9. Since there is no single digit for ten through fifteen, hex uses letters: A means 10, B means 11, C means 12, D means 13, E means 14 and F means 15. This is exactly what the logic.ly 4-Bit Digit display does. When the counter shows 1010, the 8s place and the 2s place are on, so 8 + 2 = 10, and the display shows A. When it shows 1111, every place is on, so 8 + 4 + 2 + 1 = 15, and the display shows F. Hex is useful because each hex digit stands for a whole group of 4 bits, so long binary numbers become much shorter to write. Programmers use hex for things like colors and memory addresses. Be careful: the letters in hex are digits, not words, so C is a single digit that means 12, just as 7 is a single digit that means seven.",
+  "questions": [
+    {
+      "text": "How many digits does hexadecimal use?",
+      "correct": "Sixteen",
+      "distractors": [
+        "Ten",
+        "Two",
+        "Six"
+      ],
+      "order": [
+        "d1",
+        "c",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "In hex, what does the digit A mean?",
+      "correct": "10",
+      "distractors": [
+        "1",
+        "11",
+        "16"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "c",
+        "d1"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "What does the 4-Bit Digit display show when the counter is 1111?",
+      "correct": "F",
+      "distractors": [
+        "A",
+        "E",
+        "11"
+      ],
+      "order": [
+        "d0",
+        "d1",
+        "d2",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "The counter shows 1101. Using the paragraph, what will the display show?",
+      "correct": "D, because the 8s place, the 4s place and the 1s place are on, so 8 + 4 + 1 = 13",
+      "distractors": [
+        "B, because the 8s place, the 2s place and the 1s place are on, so 8 + 2 + 1 = 11",
+        "C, because the 8s place and the 4s place are on, so 8 + 4 = 12",
+        "F, because every switch is on"
+      ],
+      "order": [
+        "c",
+        "d1",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "The display shows E, and a student says the counter must be broken because E is a letter, not a number. Which response is best supported by the paragraph?",
+      "correct": "It is not broken: in hex, E is a single digit that means 14, so the 8s place, the 4s place and the 2s place are on (8 + 4 + 2 = 14)",
+      "distractors": [
+        "It is broken, because a counter can only show the digits 0 to 9",
+        "It is not broken, but E means 5, because E is the fifth letter of the alphabet",
+        "It is not broken: E means 14, so the 8s place, the 4s place and the 1s place are on"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "c",
+        "d1"
+      ],
+      "correctLetter": "C"
+    }
+  ]
+}

@@ -1819,9 +1819,399 @@
           "answerKey": "DBCAB"
         }
       ]
+    },
+    {
+      "id": "electricity-circuits",
+      "title": "Electricity & Circuits",
+      "description": "Voltage, current and resistance, what a circuit needs, short circuits, series and parallel, LEDs, multimeters, breadboards, batteries, Volta, and lab safety.",
+      "readingLevel": "Standard (grades 6-8)",
+      "tiered": true,
+      "count": 15,
+      "worksheets": [
+        {
+          "id": "electricity-circuits-01",
+          "number": 1,
+          "topic": "What Is Electricity?",
+          "title": "Worksheet 1: What Is Electricity?",
+          "file": "data/electricity-circuits/electricity-circuits-01.json",
+          "answerKey": "BADCA"
+        },
+        {
+          "id": "electricity-circuits-02",
+          "number": 2,
+          "topic": "Voltage: The Push",
+          "title": "Worksheet 2: Voltage: The Push",
+          "file": "data/electricity-circuits/electricity-circuits-02.json",
+          "answerKey": "CABDB"
+        },
+        {
+          "id": "electricity-circuits-03",
+          "number": 3,
+          "topic": "Current: How Much Flows",
+          "title": "Worksheet 3: Current: How Much Flows",
+          "file": "data/electricity-circuits/electricity-circuits-03.json",
+          "answerKey": "DBCAC"
+        },
+        {
+          "id": "electricity-circuits-04",
+          "number": 4,
+          "topic": "Resistance: Pinching the Hose",
+          "title": "Worksheet 4: Resistance: Pinching the Hose",
+          "file": "data/electricity-circuits/electricity-circuits-04.json",
+          "answerKey": "ACDBD"
+        },
+        {
+          "id": "electricity-circuits-05",
+          "number": 5,
+          "topic": "More Resistance, Less Current (Ohm's Law Without the Math)",
+          "title": "Worksheet 5: More Resistance, Less Current (Ohm's Law Without the Math)",
+          "file": "data/electricity-circuits/electricity-circuits-05.json",
+          "answerKey": "BDACC"
+        },
+        {
+          "id": "electricity-circuits-06",
+          "number": 6,
+          "topic": "What a Circuit Needs",
+          "title": "Worksheet 6: What a Circuit Needs",
+          "file": "data/electricity-circuits/electricity-circuits-06.json",
+          "answerKey": "CADBA"
+        },
+        {
+          "id": "electricity-circuits-07",
+          "number": 7,
+          "topic": "Short Circuits",
+          "title": "Worksheet 7: Short Circuits",
+          "file": "data/electricity-circuits/electricity-circuits-07.json",
+          "answerKey": "DCBAB"
+        },
+        {
+          "id": "electricity-circuits-08",
+          "number": 8,
+          "topic": "Series Circuits",
+          "title": "Worksheet 8: Series Circuits",
+          "file": "data/electricity-circuits/electricity-circuits-08.json",
+          "answerKey": "ABCDD"
+        },
+        {
+          "id": "electricity-circuits-09",
+          "number": 9,
+          "topic": "Parallel Circuits",
+          "title": "Worksheet 9: Parallel Circuits",
+          "file": "data/electricity-circuits/electricity-circuits-09.json",
+          "answerKey": "BDCAA"
+        },
+        {
+          "id": "electricity-circuits-10",
+          "number": 10,
+          "topic": "LEDs and Polarity",
+          "title": "Worksheet 10: LEDs and Polarity",
+          "file": "data/electricity-circuits/electricity-circuits-10.json",
+          "answerKey": "CBADB"
+        },
+        {
+          "id": "electricity-circuits-11",
+          "number": 11,
+          "topic": "Using a Multimeter",
+          "title": "Worksheet 11: Using a Multimeter",
+          "file": "data/electricity-circuits/electricity-circuits-11.json",
+          "answerKey": "DACBC"
+        },
+        {
+          "id": "electricity-circuits-12",
+          "number": 12,
+          "topic": "Breadboards: How the Rows Connect",
+          "title": "Worksheet 12: Breadboards: How the Rows Connect",
+          "file": "data/electricity-circuits/electricity-circuits-12.json",
+          "answerKey": "ADBCD"
+        },
+        {
+          "id": "electricity-circuits-13",
+          "number": 13,
+          "topic": "Batteries and Power",
+          "title": "Worksheet 13: Batteries and Power",
+          "file": "data/electricity-circuits/electricity-circuits-13.json",
+          "answerKey": "BCDAA"
+        },
+        {
+          "id": "electricity-circuits-14",
+          "number": 14,
+          "topic": "Alessandro Volta and the First Battery",
+          "title": "Worksheet 14: Alessandro Volta and the First Battery",
+          "file": "data/electricity-circuits/electricity-circuits-14.json",
+          "answerKey": "CDABB"
+        },
+        {
+          "id": "electricity-circuits-15",
+          "number": 15,
+          "topic": "Electrical Safety in the Lab",
+          "title": "Worksheet 15: Electrical Safety in the Lab",
+          "file": "data/electricity-circuits/electricity-circuits-15.json",
+          "answerKey": "DBACC"
+        }
+      ]
+    },
+    {
+      "id": "logic",
+      "title": "Logic & Logic Gates",
+      "description": "True and false, 1 and 0, NOT, AND, OR, truth tables, combining gates, three inputs, XOR, NAND and NOR, gate symbols, half and full adders, Boole and Shannon.",
+      "readingLevel": "Standard (grades 6-8)",
+      "tiered": true,
+      "count": 15,
+      "worksheets": [
+        {
+          "id": "logic-01",
+          "number": 1,
+          "topic": "True and False: Boolean Statements",
+          "title": "Worksheet 1: True and False: Boolean Statements",
+          "file": "data/logic/logic-01.json",
+          "answerKey": "BDACA"
+        },
+        {
+          "id": "logic-02",
+          "number": 2,
+          "topic": "On and Off as 1 and 0",
+          "title": "Worksheet 2: On and Off as 1 and 0",
+          "file": "data/logic/logic-02.json",
+          "answerKey": "CADBD"
+        },
+        {
+          "id": "logic-03",
+          "number": 3,
+          "topic": "The NOT Gate",
+          "title": "Worksheet 3: The NOT Gate",
+          "file": "data/logic/logic-03.json",
+          "answerKey": "ACBDC"
+        },
+        {
+          "id": "logic-04",
+          "number": 4,
+          "topic": "The AND Gate",
+          "title": "Worksheet 4: The AND Gate",
+          "file": "data/logic/logic-04.json",
+          "answerKey": "DBCAB"
+        },
+        {
+          "id": "logic-05",
+          "number": 5,
+          "topic": "The OR Gate",
+          "title": "Worksheet 5: The OR Gate",
+          "file": "data/logic/logic-05.json",
+          "answerKey": "BADCA"
+        },
+        {
+          "id": "logic-06",
+          "number": 6,
+          "topic": "Truth Tables",
+          "title": "Worksheet 6: Truth Tables",
+          "file": "data/logic/logic-06.json",
+          "answerKey": "CDABD"
+        },
+        {
+          "id": "logic-07",
+          "number": 7,
+          "topic": "AND vs OR in Everyday Rules",
+          "title": "Worksheet 7: AND vs OR in Everyday Rules",
+          "file": "data/logic/logic-07.json",
+          "answerKey": "ADBCB"
+        },
+        {
+          "id": "logic-08",
+          "number": 8,
+          "topic": "Combining Gates: A AND NOT B",
+          "title": "Worksheet 8: Combining Gates: A AND NOT B",
+          "file": "data/logic/logic-08.json",
+          "answerKey": "DCABC"
+        },
+        {
+          "id": "logic-09",
+          "number": 9,
+          "topic": "Three Inputs and the Eight-Row Pattern",
+          "title": "Worksheet 9: Three Inputs and the Eight-Row Pattern",
+          "file": "data/logic/logic-09.json",
+          "answerKey": "BACDA"
+        },
+        {
+          "id": "logic-10",
+          "number": 10,
+          "topic": "XOR: One or the Other, Not Both",
+          "title": "Worksheet 10: XOR: One or the Other, Not Both",
+          "file": "data/logic/logic-10.json",
+          "answerKey": "CBDAD"
+        },
+        {
+          "id": "logic-11",
+          "number": 11,
+          "topic": "NAND and NOR",
+          "title": "Worksheet 11: NAND and NOR",
+          "file": "data/logic/logic-11.json",
+          "answerKey": "ACDBC"
+        },
+        {
+          "id": "logic-12",
+          "number": 12,
+          "topic": "Reading Gate Symbols",
+          "title": "Worksheet 12: Reading Gate Symbols",
+          "file": "data/logic/logic-12.json",
+          "answerKey": "DABCB"
+        },
+        {
+          "id": "logic-13",
+          "number": 13,
+          "topic": "The Half Adder",
+          "title": "Worksheet 13: The Half Adder",
+          "file": "data/logic/logic-13.json",
+          "answerKey": "BDCAD"
+        },
+        {
+          "id": "logic-14",
+          "number": 14,
+          "topic": "The Full Adder and the Carry",
+          "title": "Worksheet 14: The Full Adder and the Carry",
+          "file": "data/logic/logic-14.json",
+          "answerKey": "CABDA"
+        },
+        {
+          "id": "logic-15",
+          "number": 15,
+          "topic": "George Boole and Claude Shannon",
+          "title": "Worksheet 15: George Boole and Claude Shannon",
+          "file": "data/logic/logic-15.json",
+          "answerKey": "DBACB"
+        }
+      ]
+    },
+    {
+      "id": "binary",
+      "title": "Binary: Counting Like a Computer",
+      "description": "Bits and bytes, place value in binary, reading and writing binary numbers, counting 0 to 15, hexadecimal, binary addition and the carry, what a byte holds, and Leibniz.",
+      "readingLevel": "Standard (grades 6-8)",
+      "tiered": true,
+      "count": 15,
+      "worksheets": [
+        {
+          "id": "binary-01",
+          "number": 1,
+          "topic": "Bits and Bytes",
+          "title": "Worksheet 1: Bits and Bytes",
+          "file": "data/binary/binary-01.json",
+          "answerKey": "BDACB"
+        },
+        {
+          "id": "binary-02",
+          "number": 2,
+          "topic": "Why Computers Use Only Two Digits",
+          "title": "Worksheet 2: Why Computers Use Only Two Digits",
+          "file": "data/binary/binary-02.json",
+          "answerKey": "CADBA"
+        },
+        {
+          "id": "binary-03",
+          "number": 3,
+          "topic": "Place Value in Our Base-Ten Numbers",
+          "title": "Worksheet 3: Place Value in Our Base-Ten Numbers",
+          "file": "data/binary/binary-03.json",
+          "answerKey": "DBCAC"
+        },
+        {
+          "id": "binary-04",
+          "number": 4,
+          "topic": "Place Value in Binary",
+          "title": "Worksheet 4: Place Value in Binary",
+          "file": "data/binary/binary-04.json",
+          "answerKey": "ACBDB"
+        },
+        {
+          "id": "binary-05",
+          "number": 5,
+          "topic": "Reading a Binary Number",
+          "title": "Worksheet 5: Reading a Binary Number",
+          "file": "data/binary/binary-05.json",
+          "answerKey": "BADCD"
+        },
+        {
+          "id": "binary-06",
+          "number": 6,
+          "topic": "Writing a Number in Binary (Biggest Place First)",
+          "title": "Worksheet 6: Writing a Number in Binary (Biggest Place First)",
+          "file": "data/binary/binary-06.json",
+          "answerKey": "CDBAA"
+        },
+        {
+          "id": "binary-07",
+          "number": 7,
+          "topic": "Counting from 0 to 15",
+          "title": "Worksheet 7: Counting from 0 to 15",
+          "file": "data/binary/binary-07.json",
+          "answerKey": "DACBC"
+        },
+        {
+          "id": "binary-08",
+          "number": 8,
+          "topic": "The Flipping Pattern",
+          "title": "Worksheet 8: The Flipping Pattern",
+          "file": "data/binary/binary-08.json",
+          "answerKey": "ABDCB"
+        },
+        {
+          "id": "binary-09",
+          "number": 9,
+          "topic": "Adding a Fifth Bit: Every New Place Doubles",
+          "title": "Worksheet 9: Adding a Fifth Bit: Every New Place Doubles",
+          "file": "data/binary/binary-09.json",
+          "answerKey": "CBADD"
+        },
+        {
+          "id": "binary-10",
+          "number": 10,
+          "topic": "Hexadecimal: Digits A to F",
+          "title": "Worksheet 10: Hexadecimal: Digits A to F",
+          "file": "data/binary/binary-10.json",
+          "answerKey": "BCDAC"
+        },
+        {
+          "id": "binary-11",
+          "number": 11,
+          "topic": "One Hex Digit Equals Four Bits",
+          "title": "Worksheet 11: One Hex Digit Equals Four Bits",
+          "file": "data/binary/binary-11.json",
+          "answerKey": "DCABA"
+        },
+        {
+          "id": "binary-12",
+          "number": 12,
+          "topic": "Adding Binary Numbers and the Carry",
+          "title": "Worksheet 12: Adding Binary Numbers and the Carry",
+          "file": "data/binary/binary-12.json",
+          "answerKey": "ADBCD"
+        },
+        {
+          "id": "binary-13",
+          "number": 13,
+          "topic": "What One Byte Can Hold (0 to 255)",
+          "title": "Worksheet 13: What One Byte Can Hold (0 to 255)",
+          "file": "data/binary/binary-13.json",
+          "answerKey": "CABDB"
+        },
+        {
+          "id": "binary-14",
+          "number": 14,
+          "topic": "Binary All Around You (Text, Colors, Pixels)",
+          "title": "Worksheet 14: Binary All Around You (Text, Colors, Pixels)",
+          "file": "data/binary/binary-14.json",
+          "answerKey": "BDCAA"
+        },
+        {
+          "id": "binary-15",
+          "number": 15,
+          "topic": "Gottfried Leibniz and the Binary System",
+          "title": "Worksheet 15: Gottfried Leibniz and the Binary System",
+          "file": "data/binary/binary-15.json",
+          "answerKey": "DACBB"
+        }
+      ]
     }
   ],
-  "generated": "2026-10-27",
-  "totalSets": 14,
-  "totalWorksheets": 210
+  "generated": "2026-12-08",
+  "totalSets": 17,
+  "totalWorksheets": 255
 }

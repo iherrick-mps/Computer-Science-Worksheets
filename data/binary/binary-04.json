@@ -1,0 +1,94 @@
+{
+  "id": "binary-04",
+  "set": "binary",
+  "setTitle": "Binary: Counting Like a Computer",
+  "number": 4,
+  "title": "Worksheet 4: Place Value in Binary",
+  "topic": "Place Value in Binary",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "Binary uses place value just like our base-ten numbers, but each place is worth two times the place to its right. Starting from the right, the places are the 1s place, the 2s place, the 4s place and the 8s place. That is why the four switches on the logic.ly counter are labeled 8, 4, 2 and 1, from left to right. Each place can hold only a 0 or a 1. A 1 means that place is on and counts its full value; a 0 means that place is off and counts nothing. To find what a binary number means, add up the places that are on. For example, in 0110 the 4s place and the 2s place are on, so 4 + 2 = 6. In 1100 the 8s place and the 4s place are on, so 8 + 4 = 12. The rightmost place is always the 1s place, so the place values are counted from right to left, getting twice as big each step: 1, 2, 4, 8.",
+  "questions": [
+    {
+      "text": "In binary, each place is worth how much compared to the place to its right?",
+      "correct": "Two times as much",
+      "distractors": [
+        "Ten times as much",
+        "The same amount",
+        "Half as much"
+      ],
+      "order": [
+        "c",
+        "d1",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "What does a 1 in a binary place mean?",
+      "correct": "That place is on and counts its full value",
+      "distractors": [
+        "That place is off and counts nothing",
+        "That place always counts as 1, no matter where it is",
+        "The number is finished"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "c",
+        "d1"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "In the binary number 0110, which places are on?",
+      "correct": "The 4s place and the 2s place",
+      "distractors": [
+        "The 8s place and the 1s place",
+        "The 2s place and the 1s place",
+        "The 8s place and the 4s place"
+      ],
+      "order": [
+        "d0",
+        "c",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "Using the paragraph's method, what number does 0101 stand for?",
+      "correct": "5, because the 4s place and the 1s place are on, so 4 + 1 = 5",
+      "distractors": [
+        "10, because the 8s place and the 2s place are on, so 8 + 2 = 10",
+        "2, because two places are on",
+        "101, because you read it like a base-ten number"
+      ],
+      "order": [
+        "d1",
+        "d2",
+        "d0",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "A student reads 0011 as 12 and explains, \"The 8s place and the 4s place are on.\" What went wrong, based on the paragraph?",
+      "correct": "The student counted the places from the wrong end: the rightmost place is the 1s place, so 0011 has the 2s place and the 1s place on, making 2 + 1 = 3",
+      "distractors": [
+        "Nothing went wrong, because 0011 really does stand for 12",
+        "The student should have multiplied 8 x 4 = 32 instead of adding",
+        "The student forgot that every place counts, so the answer is 8 + 4 + 2 + 1 = 15"
+      ],
+      "order": [
+        "d2",
+        "c",
+        "d0",
+        "d1"
+      ],
+      "correctLetter": "B"
+    }
+  ]
+}

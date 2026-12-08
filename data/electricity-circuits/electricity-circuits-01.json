@@ -1,0 +1,94 @@
+{
+  "id": "electricity-circuits-01",
+  "set": "electricity-circuits",
+  "setTitle": "Electricity & Circuits",
+  "number": 1,
+  "title": "Worksheet 1: What Is Electricity?",
+  "topic": "What Is Electricity?",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "Electricity is the movement of electric charge from one place to another. Inside a metal wire there are huge numbers of tiny particles called electrons, and each one carries a small negative charge. When a battery is connected to a complete loop of wire, it pushes these electrons so they drift through the wire together, and this flow of charge is called electric current. The electrons were already in the wire before the battery was connected; the battery does not create them, it only pushes them along. Materials that let charge flow easily, such as copper and other metals, are called conductors, while materials that block the flow, such as plastic, rubber and glass, are called insulators. That is why a phone charger cable has copper inside and plastic on the outside: the copper carries the current, and the plastic keeps it from flowing into your hand. In TinkerCAD Circuits, every wire you draw acts like a copper conductor connecting the parts together.",
+  "questions": [
+    {
+      "text": "According to the paragraph, electricity is:",
+      "correct": "The movement of electric charge from one place to another",
+      "distractors": [
+        "A kind of heat stored inside metal",
+        "A gas that fills up a battery",
+        "The light given off by a bulb"
+      ],
+      "order": [
+        "d1",
+        "c",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "What are the tiny particles in a metal wire that carry a negative charge?",
+      "correct": "Electrons",
+      "distractors": [
+        "Insulators",
+        "Rubber particles",
+        "Light beams"
+      ],
+      "order": [
+        "c",
+        "d2",
+        "d0",
+        "d1"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "Which of these does the paragraph name as an insulator?",
+      "correct": "Rubber",
+      "distractors": [
+        "Copper",
+        "A metal wire",
+        "Aluminum foil"
+      ],
+      "order": [
+        "d0",
+        "d1",
+        "d2",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "A student builds a circuit but uses a plastic straw instead of a wire to connect the battery to the light. Based on the paragraph, what happens?",
+      "correct": "No current flows, because plastic is an insulator that blocks the flow of charge",
+      "distractors": [
+        "Current flows faster, because plastic is lighter than copper",
+        "The battery makes new electrons inside the straw, so current still flows",
+        "Current flows, but only along the outside of the straw"
+      ],
+      "order": [
+        "d1",
+        "d2",
+        "c",
+        "d0"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "A friend says, \"When you connect a battery, it fills the empty wire with brand-new electrons.\" Which response best fits the paragraph?",
+      "correct": "The friend is wrong, because the electrons are already in the wire and the battery only pushes them along",
+      "distractors": [
+        "The friend is right, because a battery's job is to create electrons",
+        "The friend is right, because a wire is empty until current starts to flow",
+        "The friend is wrong, because electrons only exist inside the battery, never in the wire"
+      ],
+      "order": [
+        "c",
+        "d2",
+        "d0",
+        "d1"
+      ],
+      "correctLetter": "A"
+    }
+  ]
+}

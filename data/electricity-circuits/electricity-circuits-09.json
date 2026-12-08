@@ -1,0 +1,94 @@
+{
+  "id": "electricity-circuits-09",
+  "set": "electricity-circuits",
+  "setTitle": "Electricity & Circuits",
+  "number": 9,
+  "title": "Worksheet 9: Parallel Circuits",
+  "topic": "Parallel Circuits",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "In a parallel circuit, parts are connected on separate branches, so charge has more than one path to follow. Each branch connects across the same two points, so each branch gets the full battery voltage. With a 9V battery and two identical bulbs in parallel, each bulb gets about 9 volts and glows just as bright as a single bulb would. If one branch breaks, the other branches still form complete loops and keep working. That is why the lights and outlets in a home are wired in parallel: turning off one lamp does not turn off the refrigerator. The total current coming from the battery is the sum of the currents in all the branches. For example, if each of two identical branches carries 15 mA, the battery supplies about 30 mA in total. This means that adding more branches makes the battery supply more current overall, so the battery runs down faster.",
+  "questions": [
+    {
+      "text": "According to the paragraph, a parallel circuit has:",
+      "correct": "Parts on separate branches, giving charge more than one path",
+      "distractors": [
+        "Parts connected one after another in a single loop",
+        "Only one path for charge to follow",
+        "No wires between the parts"
+      ],
+      "order": [
+        "d0",
+        "c",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "With a 9V battery and two identical bulbs in parallel, each bulb gets about:",
+      "correct": "9 volts",
+      "distractors": [
+        "4.5 volts",
+        "3 volts",
+        "0 volts"
+      ],
+      "order": [
+        "d1",
+        "d2",
+        "d0",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "Why are the lights and outlets in a home wired in parallel?",
+      "correct": "So turning off one lamp does not turn off other things",
+      "distractors": [
+        "So every light shares a single switch",
+        "So the bulbs glow dimmer and save money",
+        "So the voltage is split evenly between rooms"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "c",
+        "d1"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "A circuit has three identical parallel branches, and each branch carries 15 mA. Using the paragraph's rule, about how much current does the battery supply in total?",
+      "correct": "About 45 mA",
+      "distractors": [
+        "About 15 mA",
+        "About 5 mA",
+        "About 30 mA"
+      ],
+      "order": [
+        "c",
+        "d0",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "A 9V battery is lighting one bulb. A student adds a second identical bulb in parallel. Which statement best fits the paragraph?",
+      "correct": "Both bulbs glow as bright as the single bulb did, but the battery supplies about twice the current and runs down faster, because each branch gets full voltage and branch currents add",
+      "distractors": [
+        "Both bulbs glow at half brightness, because the 9 volts is split between them",
+        "The first bulb goes out, because charge can only take one branch",
+        "Brightness and battery life stay the same, because adding a branch does not change the total current"
+      ],
+      "order": [
+        "c",
+        "d1",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "A"
+    }
+  ]
+}

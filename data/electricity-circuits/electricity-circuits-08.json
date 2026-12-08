@@ -1,0 +1,94 @@
+{
+  "id": "electricity-circuits-08",
+  "set": "electricity-circuits",
+  "setTitle": "Electricity & Circuits",
+  "number": 8,
+  "title": "Worksheet 8: Series Circuits",
+  "topic": "Series Circuits",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "In a series circuit, all the parts are connected one after another in a single loop, so there is only one path for charge to follow. Because there is only one path, the current is the same through every part. If any one part breaks or is removed, the whole loop opens and everything stops, like an old string of holiday lights where one bad bulb made the entire string go dark. Adding parts in series adds their resistances together. For example, a 470 ohm resistor in series with another 470 ohm resistor acts like 940 ohms in total, about double, so with the same battery the current drops to roughly half. The battery's voltage is also shared among the parts in series. With a 9V battery and two identical bulbs in series, each bulb gets about 4.5 volts. This is why adding identical bulbs in series makes each one glow dimmer than a single bulb would.",
+  "questions": [
+    {
+      "text": "According to the paragraph, a series circuit has:",
+      "correct": "Parts connected one after another in a single loop, with only one path",
+      "distractors": [
+        "Each part on its own separate branch",
+        "No battery at all",
+        "Two batteries sitting side by side"
+      ],
+      "order": [
+        "c",
+        "d2",
+        "d0",
+        "d1"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "In a series circuit, if one part breaks or is removed:",
+      "correct": "The whole loop opens and everything stops",
+      "distractors": [
+        "Only that one part turns off",
+        "The other parts glow brighter",
+        "The battery's voltage doubles"
+      ],
+      "order": [
+        "d0",
+        "c",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "Two 470 ohm resistors in series act like a total of about:",
+      "correct": "940 ohms",
+      "distractors": [
+        "470 ohms",
+        "235 ohms",
+        "15 mA"
+      ],
+      "order": [
+        "d1",
+        "d2",
+        "c",
+        "d0"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "Three identical bulbs are connected in series to a 9V battery. Using the paragraph's rule, about how many volts does each bulb get?",
+      "correct": "About 3 volts, because the 9 volts is shared among the three bulbs",
+      "distractors": [
+        "About 9 volts, because every bulb gets the full battery",
+        "About 4.5 volts, because series circuits always split in half",
+        "About 27 volts, because the bulbs add their voltages"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "d1",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "A student adds a second identical resistor in series and expects the current to double, because \"more resistors means more current.\" Which evaluation best fits the paragraph?",
+      "correct": "Wrong: resistances add in series, so the total resistance about doubles and the current drops to roughly half",
+      "distractors": [
+        "Right: each resistor adds its own current to the loop",
+        "Wrong: the current stays exactly the same no matter how many resistors are added",
+        "Right: current goes up whenever resistance goes up"
+      ],
+      "order": [
+        "d0",
+        "d1",
+        "d2",
+        "c"
+      ],
+      "correctLetter": "D"
+    }
+  ]
+}

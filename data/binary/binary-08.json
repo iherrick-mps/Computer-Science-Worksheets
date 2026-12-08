@@ -1,0 +1,94 @@
+{
+  "id": "binary-08",
+  "set": "binary",
+  "setTitle": "Binary: Counting Like a Computer",
+  "number": 8,
+  "title": "Worksheet 8: The Flipping Pattern",
+  "topic": "The Flipping Pattern",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "When you count up in binary, each place flips between 0 and 1 in a steady pattern. The 1s place flips every single count: 0, 1, 0, 1. The 2s place flips every 2 counts: it stays 0 for two numbers, then 1 for two numbers. The 4s place flips every 4 counts, and the 8s place flips every 8 counts. Each place flips half as often as the place to its right. You can see this in the count from 0 to 15. The 8s place is 0 for the first eight numbers, 0 through 7, and 1 for the last eight, 8 through 15. The 4s place is 0 for 0 to 3, 1 for 4 to 7, 0 for 8 to 11, and 1 for 12 to 15. Counting from 0 up to 15 takes 15 steps, so the 1s place changes 15 times, while the 8s place changes only once, at the step from 7 (0111) to 8 (1000). The pattern shows something else too: every odd number has the 1s place on, and every even number has it off.",
+  "questions": [
+    {
+      "text": "Which place flips every single time you count up by 1?",
+      "correct": "The 1s place",
+      "distractors": [
+        "The 8s place",
+        "The 2s place",
+        "The 4s place"
+      ],
+      "order": [
+        "c",
+        "d2",
+        "d0",
+        "d1"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "For the numbers 0 through 7, what is the 8s place?",
+      "correct": "0 (off)",
+      "distractors": [
+        "1 (on)",
+        "It flips every count",
+        "It is on for 0 to 3 only"
+      ],
+      "order": [
+        "d0",
+        "c",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "How often does each place flip compared to the place to its right?",
+      "correct": "Half as often",
+      "distractors": [
+        "Twice as often",
+        "Exactly as often",
+        "Ten times as often"
+      ],
+      "order": [
+        "d1",
+        "d2",
+        "d0",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "Using the flipping pattern, which statement about 13 is true?",
+      "correct": "The 4s place is on, because it is 1 for 12 to 15, and the 1s place is on, because 13 is odd",
+      "distractors": [
+        "The 4s place is off, because it is 0 for 8 to 11",
+        "The 1s place is off, because 13 is bigger than 8",
+        "Only the 8s place is on, because 13 is bigger than 8"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "c",
+        "d1"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "While counting from 0 to 15, a student predicts that the 2s place will change about as many times as the 1s place. Which judgment is best supported by the paragraph?",
+      "correct": "Wrong: each place flips half as often as the place to its right, so the 2s place changes only about half as many times as the 1s place",
+      "distractors": [
+        "Right: every place changes each time you add 1",
+        "Wrong: the 2s place changes only once, just like the 8s place",
+        "Right: the 2s place and the 1s place sit next to each other, so they always flip together"
+      ],
+      "order": [
+        "d0",
+        "c",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "B"
+    }
+  ]
+}

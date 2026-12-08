@@ -1,0 +1,94 @@
+{
+  "id": "electricity-circuits-07",
+  "set": "electricity-circuits",
+  "setTitle": "Electricity & Circuits",
+  "number": 7,
+  "title": "Worksheet 7: Short Circuits",
+  "topic": "Short Circuits",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "A short circuit happens when charge finds a path with almost no resistance, usually a bare wire connecting a battery's positive terminal straight to its negative terminal and skipping the load. Because the resistance is so low, a very large current rushes through the wire. That large current turns a lot of electrical energy into heat very quickly, so the wire and battery can get hot enough to burn skin, melt plastic or damage the battery. A short circuit can also steal the current from part of a circuit. If a wire connects across an LED's two legs, the charge takes the easy wire path instead, and the LED goes dark. Charge flows through every available path, but far more of it flows through the path with less resistance. In TinkerCAD Circuits, connecting a wire directly across a 9V battery can make the simulator show a warning, which is a safe way to see what would be a dangerous mistake on a real lab bench.",
+  "questions": [
+    {
+      "text": "According to the paragraph, a short circuit happens when:",
+      "correct": "Charge finds a path with almost no resistance, usually skipping the load",
+      "distractors": [
+        "A circuit is built with very short wires",
+        "A circuit is missing a wire",
+        "A circuit uses a smaller battery"
+      ],
+      "order": [
+        "d1",
+        "d2",
+        "d0",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "Why is a short circuit dangerous?",
+      "correct": "A very large current turns a lot of energy into heat very quickly",
+      "distractors": [
+        "The current drops to zero and the battery breaks",
+        "The battery's voltage doubles",
+        "The LED becomes too bright to look at"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "c",
+        "d1"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "If a wire connects across an LED's two legs, the LED:",
+      "correct": "Goes dark",
+      "distractors": [
+        "Glows brighter",
+        "Starts blinking",
+        "Changes color"
+      ],
+      "order": [
+        "d0",
+        "c",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "A circuit has a battery, a resistor and an LED in one loop. A student lays a bare wire across the resistor's two ends. Based on the paragraph, what happens?",
+      "correct": "Most of the charge takes the wire instead of the resistor, so the resistor stops limiting the current",
+      "distractors": [
+        "The resistor gets hotter, because now more current goes through it",
+        "The whole circuit turns off, like an open circuit",
+        "Nothing changes, because charge ignores extra wires"
+      ],
+      "order": [
+        "c",
+        "d1",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "A classmate says, \"In a short, charge only takes the easiest path, so not even a tiny bit goes through the LED.\" Which statement is most accurate, based on the paragraph?",
+      "correct": "Close, but not exact: charge flows through every path, but so much more takes the low-resistance wire that the LED goes dark",
+      "distractors": [
+        "Completely right, because charge can only ever use one path at a time",
+        "Wrong, because charge prefers the path with more resistance",
+        "Wrong, because in a short the LED gets the most current and glows brightest"
+      ],
+      "order": [
+        "d2",
+        "c",
+        "d0",
+        "d1"
+      ],
+      "correctLetter": "B"
+    }
+  ]
+}
