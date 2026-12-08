@@ -1,0 +1,94 @@
+{
+  "id": "logic-02",
+  "set": "logic",
+  "setTitle": "Logic & Logic Gates",
+  "number": 2,
+  "title": "Worksheet 2: On and Off as 1 and 0",
+  "topic": "On and Off as 1 and 0",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "Computers and circuits use only two values, which can be written as 1 and 0. In a circuit, 1 means on and 0 means off. In logic, 1 also means true and 0 means false, so on, 1 and true are three names for the same value, and off, 0 and false are three names for the other. In the logic.ly program, a switch is an input you click to turn on or off, and a light bulb is an output that glows when it receives a 1 and stays dark when it receives a 0. If you connect a switch straight to a bulb, the bulb simply copies the switch: switch on gives a lit bulb, and switch off gives a dark bulb. Using only two values makes circuits reliable, because a part only has to tell the difference between on and off, not between many in-between levels. A row of switches can stand for a longer pattern. For example, three switches set to on, off, on can be written as 101, with each switch standing for one place in the pattern.",
+  "questions": [
+    {
+      "text": "In a circuit, what does 1 mean?",
+      "correct": "On",
+      "distractors": [
+        "Off",
+        "Broken",
+        "Half on"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "c",
+        "d1"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "In logic.ly, a light bulb is:",
+      "correct": "An output that glows when it receives a 1",
+      "distractors": [
+        "An input you click to turn on or off",
+        "An output that glows when it receives a 0",
+        "A switch that stores long numbers"
+      ],
+      "order": [
+        "c",
+        "d0",
+        "d2",
+        "d1"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "According to the paragraph, why does using only two values make circuits reliable?",
+      "correct": "A part only has to tell the difference between on and off",
+      "distractors": [
+        "Circuits with two values never need electricity",
+        "Light bulbs only come in two colors",
+        "Computers cannot count higher than two"
+      ],
+      "order": [
+        "d2",
+        "d1",
+        "d0",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "Four switches in a row are set to off, on, on, off. How would this pattern be written?",
+      "correct": "0110",
+      "distractors": [
+        "1001",
+        "0101",
+        "1100"
+      ],
+      "order": [
+        "d0",
+        "c",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "A light bulb wired straight to a switch is dark. What can you conclude?",
+      "correct": "The switch is off, which also means 0 and false, because the bulb copies the switch",
+      "distractors": [
+        "The switch is on, because a dark bulb stands for 1",
+        "The switch is on but its value is false, since on and true are different values",
+        "Nothing, because a bulb wired straight to a switch can show a different value from the switch"
+      ],
+      "order": [
+        "d1",
+        "d2",
+        "d0",
+        "c"
+      ],
+      "correctLetter": "D"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "logic-10",
+  "set": "logic",
+  "setTitle": "Logic & Logic Gates",
+  "number": 10,
+  "title": "Worksheet 10: XOR: One or the Other, Not Both",
+  "topic": "XOR: One or the Other, Not Both",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "XOR, short for exclusive OR, is a gate with two inputs whose output is on when exactly one input is on. Its truth table: A off and B off gives off. A off and B on gives on. A on and B off gives on. A on and B on gives off. The only difference from a regular OR gate is the last row: OR gives on when both inputs are on, but XOR gives off. Another way to say it is that XOR is on when the two inputs are different and off when they are the same. A good example is a hallway light with a switch at each end. Flipping either switch changes the light, whether it was on or off. If both switches are down, the light is off. Flip one up and the light comes on. Flip the other one up too and it goes off again. This \"one or the other, but not both\" rule matches the everyday \"soup or salad\" meaning of or, while the logic OR gate does include both.",
+  "questions": [
+    {
+      "text": "When is the output of an XOR gate on?",
+      "correct": "When exactly one input is on",
+      "distractors": [
+        "When both inputs are on",
+        "When both inputs are off",
+        "When at least one input is on, including both"
+      ],
+      "order": [
+        "d0",
+        "d1",
+        "c",
+        "d2"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "What is the only difference between XOR and a regular OR gate?",
+      "correct": "When both inputs are on, OR gives on but XOR gives off",
+      "distractors": [
+        "When both inputs are off, OR gives off but XOR gives on",
+        "XOR has three inputs and OR has two",
+        "XOR is on in every row"
+      ],
+      "order": [
+        "d1",
+        "c",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "Another way to describe XOR is that it is on when:",
+      "correct": "The two inputs are different",
+      "distractors": [
+        "The two inputs are the same",
+        "Input A is on, no matter what B is",
+        "Both inputs are off"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "d1",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "In the hallway, one switch is up and one is down, so the light is on. Someone flips the down switch up. What happens to the light?",
+      "correct": "It goes off, because both switches are now the same",
+      "distractors": [
+        "It stays on, because one switch is still up",
+        "It stays on, because OR includes the case where both are on",
+        "It gets brighter, because two switches are up"
+      ],
+      "order": [
+        "c",
+        "d0",
+        "d2",
+        "d1"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "A student tests a mystery gate only in the rows \"A off, B on\" and \"A on, B off,\" and gets on both times. Can the student tell whether it is OR or XOR?",
+      "correct": "No, because OR and XOR agree on those rows; the student must test both on, where OR gives on and XOR gives off",
+      "distractors": [
+        "Yes, it must be XOR, because XOR is on when exactly one input is on",
+        "Yes, it must be OR, because OR is on whenever one input is on",
+        "No, and the student must test both off, because that is the row where OR and XOR differ"
+      ],
+      "order": [
+        "d2",
+        "d1",
+        "d0",
+        "c"
+      ],
+      "correctLetter": "D"
+    }
+  ]
+}

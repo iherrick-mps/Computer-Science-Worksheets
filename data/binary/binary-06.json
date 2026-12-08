@@ -1,0 +1,94 @@
+{
+  "id": "binary-06",
+  "set": "binary",
+  "setTitle": "Binary: Counting Like a Computer",
+  "number": 6,
+  "title": "Worksheet 6: Writing a Number in Binary (Biggest Place First)",
+  "topic": "Writing a Number in Binary (Biggest Place First)",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "To write a regular number in binary, start with the biggest place and work down. With 4 switches, the biggest place is the 8s place. Ask: does 8 fit into the number? If yes, turn on the 8s place and subtract 8. Then ask the same question for the 4s place, then the 2s place, then the 1s place, each time using whatever is left over. A place that does not fit stays off as 0. Here is 13. Does 8 fit into 13? Yes, so the 8s place is on, and 13 - 8 = 5 is left. Does 4 fit into 5? Yes, so the 4s place is on, and 5 - 4 = 1 is left. Does 2 fit into 1? No, so the 2s place is off. Does 1 fit into 1? Yes, so the 1s place is on, and 0 is left. Reading the switches from left to right gives 1101. To check, add the places that are on: 8 + 4 + 1 = 13. Once 0 is left over, every place below stays off.",
+  "questions": [
+    {
+      "text": "When writing a number in binary with 4 switches, which place do you start with?",
+      "correct": "The biggest place, the 8s place",
+      "distractors": [
+        "The 1s place",
+        "The 2s place",
+        "Whichever place is in the middle"
+      ],
+      "order": [
+        "d0",
+        "d1",
+        "c",
+        "d2"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "What happens to a place that does not fit into what is left over?",
+      "correct": "It stays off as 0",
+      "distractors": [
+        "It is turned on anyway",
+        "You start over from the 1s place",
+        "You subtract it anyway"
+      ],
+      "order": [
+        "d1",
+        "d2",
+        "d0",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "What is 13 written in binary?",
+      "correct": "1101",
+      "distractors": [
+        "1011",
+        "1111",
+        "1110"
+      ],
+      "order": [
+        "d2",
+        "c",
+        "d0",
+        "d1"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "Using the biggest-place-first method, how do you write 6 in binary?",
+      "correct": "0110: 8 does not fit, 4 fits and leaves 2, 2 fits and leaves 0, so the 1s place stays off",
+      "distractors": [
+        "0011: the 2s place and the 1s place are on",
+        "1100: the 8s place and the 4s place are on",
+        "0111: the 4s place, the 2s place and the 1s place are on"
+      ],
+      "order": [
+        "c",
+        "d0",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "A student builds 10 by starting at the smallest place. They turn on the 1s place, the 2s place and the 4s place, reach 7, and then find that 8 is too big for the 3 they still need. What does the paragraph's method show they should have done?",
+      "correct": "Start with the 8s place: 8 fits into 10 and leaves 2, so the 4s place is off, the 2s place is on and the 1s place is off, giving 1010",
+      "distractors": [
+        "Turn on every switch, because 1111 is the closest they can get to 10",
+        "Keep 0111 and add 3 more to the 1s place",
+        "Start with the 1s place but skip the 4s place, giving 1011"
+      ],
+      "order": [
+        "c",
+        "d1",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "A"
+    }
+  ]
+}

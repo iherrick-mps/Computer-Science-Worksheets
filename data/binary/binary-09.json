@@ -1,0 +1,94 @@
+{
+  "id": "binary-09",
+  "set": "binary",
+  "setTitle": "Binary: Counting Like a Computer",
+  "number": 9,
+  "title": "Worksheet 9: Adding a Fifth Bit: Every New Place Doubles",
+  "topic": "Adding a Fifth Bit: Every New Place Doubles",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "A 4-switch counter can only reach 15, because 1111 means 8 + 4 + 2 + 1 = 15. To count higher, you add a fifth switch on the left. Since every place is worth two times the place to its right, the new place is worth 2 x 8 = 16, so it is the 16s place. Now the places are 16, 8, 4, 2 and 1. With all five switches on, 11111 equals 16 + 8 + 4 + 2 + 1 = 31. Adding one place also doubles how many numbers you can show: 4 bits show 16 numbers (0 to 15), and 5 bits show 32 numbers (0 to 31). For example, 10010 has the 16s place and the 2s place on, so 16 + 2 = 18. A sixth switch would be the 32s place, a seventh the 64s place and an eighth the 128s place. Here is a handy pattern: the largest number you can show is always one less than the value of the next place. With 4 bits, the next place is 16, and the largest number is 15.",
+  "questions": [
+    {
+      "text": "What is the fifth place in binary worth?",
+      "correct": "16",
+      "distractors": [
+        "10",
+        "5",
+        "32"
+      ],
+      "order": [
+        "d0",
+        "d1",
+        "c",
+        "d2"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "What number does 11111 stand for?",
+      "correct": "31",
+      "distractors": [
+        "15",
+        "32",
+        "5"
+      ],
+      "order": [
+        "d1",
+        "c",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "How many different numbers can 5 bits show?",
+      "correct": "32, from 0 to 31",
+      "distractors": [
+        "31, from 1 to 31",
+        "16, from 0 to 15",
+        "25, from 0 to 24"
+      ],
+      "order": [
+        "c",
+        "d2",
+        "d0",
+        "d1"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "With six switches (the 32s, 16s, 8s, 4s, 2s and 1s places), what number does 101001 stand for?",
+      "correct": "41, because the 32s place, the 8s place and the 1s place are on, so 32 + 8 + 1 = 41",
+      "distractors": [
+        "37, because the 32s place, the 4s place and the 1s place are on, so 32 + 4 + 1 = 37",
+        "3, because three places are on",
+        "63, because six switches are being used"
+      ],
+      "order": [
+        "d0",
+        "d1",
+        "d2",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "A classmate says a 5-switch counter should reach 20, because each switch adds 4 more numbers. Which response is best supported by the paragraph?",
+      "correct": "Wrong: each new place doubles, so the fifth switch is the 16s place and the largest number becomes 16 + 8 + 4 + 2 + 1 = 31",
+      "distractors": [
+        "Right: 5 switches times 4 numbers each equals 20",
+        "Wrong: the largest number is 16, because the new place is the 16s place",
+        "Wrong: it still stops at 15, because a new switch adds no new place"
+      ],
+      "order": [
+        "d1",
+        "d2",
+        "d0",
+        "c"
+      ],
+      "correctLetter": "D"
+    }
+  ]
+}

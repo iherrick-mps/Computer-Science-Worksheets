@@ -1,0 +1,94 @@
+{
+  "id": "electricity-circuits-11",
+  "set": "electricity-circuits",
+  "setTitle": "Electricity & Circuits",
+  "number": 11,
+  "title": "Worksheet 11: Using a Multimeter",
+  "topic": "Using a Multimeter",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "A multimeter is a tool that can measure several things, including voltage, current and resistance. How you connect it depends on what you are measuring. To measure current, the meter must go in the loop, in series, so the charge flows through the meter itself. You do this by opening the loop at one point and connecting the meter's two probes to the two ends of the gap. To measure voltage, the meter goes across a part, with one probe touching each side of it, and the loop is not opened. For example, in TinkerCAD a student measures the current in a loop with a 9V battery, a 470 ohm resistor and an LED by placing the meter, set to current mode, between the resistor and the LED, and it reads about 15 mA. To measure the battery's voltage, the student sets the meter to voltage mode and touches one probe to each battery terminal, and it reads about 9 V. Mixing these up gives wrong results: in current mode, a meter placed across a part acts almost like a plain wire and makes a short circuit around it.",
+  "questions": [
+    {
+      "text": "To measure current, the multimeter must be placed:",
+      "correct": "In the loop, in series, so the charge flows through it",
+      "distractors": [
+        "Across a part, without opening the loop",
+        "Touching only one wire",
+        "Next to the circuit without touching it"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "d1",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "To measure voltage, the multimeter is placed:",
+      "correct": "Across a part, with one probe on each side",
+      "distractors": [
+        "In the loop, after opening it at one point",
+        "Only on the negative terminal",
+        "Inside the battery"
+      ],
+      "order": [
+        "c",
+        "d0",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "When the student measures the 9V battery in voltage mode, the meter reads about:",
+      "correct": "9 V",
+      "distractors": [
+        "15 mA",
+        "470 ohms",
+        "4.5 V"
+      ],
+      "order": [
+        "d1",
+        "d2",
+        "c",
+        "d0"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "A student wants to measure the voltage across the resistor in the loop. Based on the paragraph, how should she do it?",
+      "correct": "Set the meter to voltage mode and touch one probe to each end of the resistor, without opening the loop",
+      "distractors": [
+        "Set the meter to current mode and touch one probe to each end of the resistor",
+        "Remove the resistor and put the meter in its place in voltage mode",
+        "Open the loop and connect the meter in series in voltage mode"
+      ],
+      "order": [
+        "d2",
+        "c",
+        "d0",
+        "d1"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "A student sets the meter to current mode and touches its probes to both legs of a glowing LED. The LED goes dark. Which explanation best fits the paragraph?",
+      "correct": "In current mode the meter acts almost like a plain wire, so placing it across the LED made a short path around it",
+      "distractors": [
+        "The meter used up all of the current to make its reading",
+        "The meter was in series, which always turns off the LED",
+        "Current mode flips the LED's polarity, so it blocks the current"
+      ],
+      "order": [
+        "d0",
+        "d1",
+        "c",
+        "d2"
+      ],
+      "correctLetter": "C"
+    }
+  ]
+}

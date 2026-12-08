@@ -1,0 +1,94 @@
+{
+  "id": "binary-12",
+  "set": "binary",
+  "setTitle": "Binary: Counting Like a Computer",
+  "number": 12,
+  "title": "Worksheet 12: Adding Binary Numbers and the Carry",
+  "topic": "Adding Binary Numbers and the Carry",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "Adding binary numbers works like adding regular numbers: line them up, start at the 1s place on the right, and carry when a place gets too full. In binary a place can only hold 0 or 1, so there are four simple rules: 0 + 0 = 0, 0 + 1 = 1, 1 + 0 = 1, and 1 + 1 = 10, which means write 0 and carry 1 to the next place to the left. If a carry lands on a place where both numbers already have 1, then 1 + 1 + 1 = 11, so write 1 and carry 1 again. Here is 0101 (5) plus 0011 (3). In the 1s place, 1 + 1 = 10: write 0, carry 1. In the 2s place, 0 + 1 + the carried 1 = 10: write 0, carry 1. In the 4s place, 1 + 0 + the carried 1 = 10: write 0, carry 1. In the 8s place, 0 + 0 + the carried 1 = 1. The answer is 1000, which is 8, and 5 + 3 = 8 checks out.",
+  "questions": [
+    {
+      "text": "In binary, what is 1 + 1?",
+      "correct": "10: write 0 and carry 1",
+      "distractors": [
+        "2",
+        "11: write 1 and carry 1",
+        "0, with nothing carried"
+      ],
+      "order": [
+        "c",
+        "d0",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "Where do you start when adding two binary numbers?",
+      "correct": "At the 1s place on the right",
+      "distractors": [
+        "At the 8s place on the left",
+        "At whichever place has the most 1s",
+        "In the middle"
+      ],
+      "order": [
+        "d1",
+        "d2",
+        "d0",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "What is 0101 + 0011?",
+      "correct": "1000, which is 8",
+      "distractors": [
+        "0112",
+        "1111",
+        "0110"
+      ],
+      "order": [
+        "d2",
+        "c",
+        "d0",
+        "d1"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "Using the paragraph's rules, what is 0110 (6) + 0011 (3)?",
+      "correct": "1001, which is 9, because the 8s place and the 1s place are on",
+      "distractors": [
+        "0121, because 1 + 1 is 2 in the 2s place",
+        "0101, because the carries are left out",
+        "1100, because the 8s place and the 4s place are on"
+      ],
+      "order": [
+        "d0",
+        "d1",
+        "c",
+        "d2"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "Adding 0111 + 0001 changes every switch on the counter. Which explanation is best supported by the paragraph?",
+      "correct": "The 1s, 2s and 4s places each get 1 + 1 (counting the carry), so each writes 0 and carries, and the last carry turns on the 8s place, giving 1000, which is 8",
+      "distractors": [
+        "Adding always turns every switch on, so the answer is 1111",
+        "1 + 1 = 2, so the answer is 0112",
+        "The carry moves to the right, into the 1s place, so every switch flips"
+      ],
+      "order": [
+        "d1",
+        "d2",
+        "d0",
+        "c"
+      ],
+      "correctLetter": "D"
+    }
+  ]
+}

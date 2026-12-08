@@ -1,0 +1,94 @@
+{
+  "id": "binary-05",
+  "set": "binary",
+  "setTitle": "Binary: Counting Like a Computer",
+  "number": 5,
+  "title": "Worksheet 5: Reading a Binary Number",
+  "topic": "Reading a Binary Number",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "Reading a binary number means turning it into a regular number. The method has three steps. First, label each place, starting at the right: the 1s place, the 2s place, the 4s place and the 8s place. Second, find every place that holds a 1. Third, add those places together and ignore the places that hold a 0. For example, take 1011. The 8s place is 1, the 4s place is 0, the 2s place is 1 and the 1s place is 1. So the 8s place, the 2s place and the 1s place are on, and 8 + 2 + 1 = 11. In logic.ly, the 4-Bit Digit display shows 11 as the letter B, because it shows 10 to 15 as the letters A to F. A good explanation always names the places, like \"the 8s place and the 1s place are on, so 8 + 1 = 9\" for 1001. Saying \"I guessed\" or \"it just looked right\" does not prove anything, because nobody can check it.",
+  "questions": [
+    {
+      "text": "What is the first step in reading a binary number?",
+      "correct": "Label each place, starting at the right",
+      "distractors": [
+        "Add up every digit, including the 0s",
+        "Turn every switch on",
+        "Read the number like a base-ten number"
+      ],
+      "order": [
+        "d2",
+        "c",
+        "d0",
+        "d1"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "What number does 1011 stand for?",
+      "correct": "11",
+      "distractors": [
+        "13",
+        "3",
+        "1,011"
+      ],
+      "order": [
+        "c",
+        "d0",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "How does the 4-Bit Digit display show the number 11?",
+      "correct": "As the letter B",
+      "distractors": [
+        "As the letter A",
+        "As the letter C",
+        "As the digits 1011"
+      ],
+      "order": [
+        "d1",
+        "d2",
+        "d0",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "Using the three steps, what number does 1110 stand for?",
+      "correct": "14, because the 8s place, the 4s place and the 2s place are on, so 8 + 4 + 2 = 14",
+      "distractors": [
+        "7, because the 4s place, the 2s place and the 1s place are on, so 4 + 2 + 1 = 7",
+        "3, because three places are on",
+        "15, because every switch is counted"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "c",
+        "d1"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "Two students explain 1001. One says, \"It's 9. I was guessing, but it looked right.\" The other says, \"The 8s place and the 1s place are on, so 8 + 1 = 9.\" Which explanation is better, according to the paragraph?",
+      "correct": "The second, because naming the places that are on shows how the answer was found, so anyone can check it",
+      "distractors": [
+        "The first, because getting the right number is all that matters",
+        "They are equally good, because both students said 9",
+        "The second, because 8 + 1 is a harder problem than guessing"
+      ],
+      "order": [
+        "d0",
+        "d1",
+        "d2",
+        "c"
+      ],
+      "correctLetter": "D"
+    }
+  ]
+}

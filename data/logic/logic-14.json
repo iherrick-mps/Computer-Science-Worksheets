@@ -1,0 +1,94 @@
+{
+  "id": "logic-14",
+  "set": "logic",
+  "setTitle": "Logic & Logic Gates",
+  "number": 14,
+  "title": "Worksheet 14: The Full Adder and the Carry",
+  "topic": "The Full Adder and the Carry",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "A half adder can add two bits, but adding longer binary numbers needs one more input. When adding column by column, each column may get a carry from the column on its right. A full adder handles this by adding three bits: A, B and a carry-in from the previous column. It gives two outputs, a sum and a carry-out, and the carry-out is passed to the next column to the left. If none of the three bits is on, the sum is 0 and the carry is 0. If exactly one is on, the sum is 1 and the carry is 0. If exactly two are on, the total is two, written 10 in binary, so the sum is 0 and the carry is 1. If all three are on, 1 + 1 + 1 is three, written 11, so the sum is 1 and the carry is 1. A full adder can be built from two half adders and an OR gate. Chaining full adders side by side, with each carry-out feeding the next carry-in, lets a circuit add binary numbers of any length.",
+  "questions": [
+    {
+      "text": "What three bits does a full adder add?",
+      "correct": "A, B and a carry-in",
+      "distractors": [
+        "A, B and a sum",
+        "A, B and a NOT",
+        "A, B and a carry-out"
+      ],
+      "order": [
+        "d2",
+        "d1",
+        "c",
+        "d0"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "When all three inputs are on, what are the sum and carry?",
+      "correct": "Sum 1 and carry 1",
+      "distractors": [
+        "Sum 0 and carry 1",
+        "Sum 1 and carry 0",
+        "Sum 0 and carry 0"
+      ],
+      "order": [
+        "c",
+        "d0",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "According to the paragraph, a full adder can be built from:",
+      "correct": "Two half adders and an OR gate",
+      "distractors": [
+        "One NOT gate",
+        "Three AND gates and nothing else",
+        "Two XOR gates and a light bulb"
+      ],
+      "order": [
+        "d1",
+        "c",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "A full adder has A on, B off and carry-in on. What are the sum and carry-out?",
+      "correct": "Sum 0 and carry 1",
+      "distractors": [
+        "Sum 1 and carry 0",
+        "Sum 1 and carry 1",
+        "Sum 0 and carry 0"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "d1",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "When adding long binary numbers, why can a half adder alone not handle a middle column?",
+      "correct": "Because a middle column may get a carry from the column on its right, giving three bits to add, and a half adder takes only two",
+      "distractors": [
+        "Because a half adder can add only the leftmost column",
+        "Because middle columns never receive a carry, so there is nothing for it to add",
+        "Because the carry-out must be passed to the column on the right, which a half adder cannot reach"
+      ],
+      "order": [
+        "c",
+        "d0",
+        "d2",
+        "d1"
+      ],
+      "correctLetter": "A"
+    }
+  ]
+}

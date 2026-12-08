@@ -1,0 +1,94 @@
+{
+  "id": "binary-03",
+  "set": "binary",
+  "setTitle": "Binary: Counting Like a Computer",
+  "number": 3,
+  "title": "Worksheet 3: Place Value in Our Base-Ten Numbers",
+  "topic": "Place Value in Our Base-Ten Numbers",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "Our everyday number system is called base ten because it uses ten digits, 0 through 9, and every place is worth ten times the place to its right. Starting from the right, the places are the 1s place, the 10s place, the 100s place and the 1,000s place. A digit's value depends on which place it sits in. Take the number 352. The 3 is in the 100s place, so it is worth 3 x 100 = 300. The 5 is in the 10s place, so it is worth 5 x 10 = 50. The 2 is in the 1s place, so it is worth 2. Adding them gives 300 + 50 + 2 = 352. The same digit can mean very different amounts: the 5 in 50 is worth fifty, but the 5 in 500 is worth five hundred. A 0 holds a place open, which is why 304 and 34 are not the same number. Binary works the same way, except each place is worth two times the place to its right instead of ten.",
+  "questions": [
+    {
+      "text": "Why is our everyday number system called base ten?",
+      "correct": "It uses ten digits, 0 through 9, and each place is worth ten times the place to its right",
+      "distractors": [
+        "It can only show numbers up to ten",
+        "Every number in it has exactly ten places",
+        "Each place is worth two times the place to its right"
+      ],
+      "order": [
+        "d0",
+        "d1",
+        "d2",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "In the number 352, what is the 3 worth?",
+      "correct": "300",
+      "distractors": [
+        "3",
+        "30",
+        "3,000"
+      ],
+      "order": [
+        "d1",
+        "c",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "Which place is farthest to the right in a base-ten number?",
+      "correct": "The 1s place",
+      "distractors": [
+        "The 10s place",
+        "The 100s place",
+        "The 1,000s place"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "c",
+        "d1"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "Using the paragraph's method, what is the 7 worth in the number 4,071?",
+      "correct": "70, because it sits in the 10s place",
+      "distractors": [
+        "7, because it sits in the 1s place",
+        "700, because it sits in the 100s place",
+        "0, because the 0 next to it cancels it out"
+      ],
+      "order": [
+        "c",
+        "d0",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "A student says 304 and 34 are the same number because they use the same digits except for a 0. Which response is best supported by the paragraph?",
+      "correct": "They are different: the 0 holds the 10s place open, so the 3 in 304 sits in the 100s place and is worth 300, while the 3 in 34 is worth only 30",
+      "distractors": [
+        "They are the same, because a 0 is worth nothing and can be left out",
+        "They are the same, because the digits in both numbers add up to 7",
+        "They are different, but only because 304 has more digits written down"
+      ],
+      "order": [
+        "d1",
+        "d2",
+        "c",
+        "d0"
+      ],
+      "correctLetter": "C"
+    }
+  ]
+}

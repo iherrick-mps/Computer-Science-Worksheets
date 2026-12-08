@@ -1,0 +1,94 @@
+{
+  "id": "logic-15",
+  "set": "logic",
+  "setTitle": "Logic & Logic Gates",
+  "number": 15,
+  "title": "Worksheet 15: George Boole and Claude Shannon",
+  "topic": "George Boole and Claude Shannon",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "The logic in this unit has a history. George Boole was an English mathematician in the 1800s who created an algebra of true and false. In ordinary algebra, letters stand for numbers, but in Boole's algebra, letters stand for statements that are either true or false, often written as 1 and 0, combined with operations like AND, OR and NOT. He published these ideas in an 1854 book called The Laws of Thought. In Boole's lifetime there were no electronic computers, and his work was a way to study reasoning. In 1937, more than 70 years after Boole died, an American student named Claude Shannon wrote a master's thesis at MIT showing that circuits made of switches can carry out Boole's logic. Two switches placed one after the other, in series, let current through only if both are closed, which acts like AND. Two switches placed side by side, in parallel, let current through if either one is closed, which acts like OR. Shannon's idea connected Boole's math to real machines and became a foundation for designing digital circuits.",
+  "questions": [
+    {
+      "text": "Who was George Boole?",
+      "correct": "An English mathematician in the 1800s who created an algebra of true and false",
+      "distractors": [
+        "An American student who wrote a thesis at MIT in 1937",
+        "The inventor of the first electronic computer",
+        "A scientist who invented the light bulb"
+      ],
+      "order": [
+        "d0",
+        "d1",
+        "d2",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "What did Claude Shannon's 1937 master's thesis show?",
+      "correct": "That circuits made of switches can carry out Boole's logic",
+      "distractors": [
+        "That computers can only use numbers from 0 to 9",
+        "That Boole's algebra was wrong",
+        "That switches work best when they are always closed"
+      ],
+      "order": [
+        "d1",
+        "c",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "Two switches placed one after the other, in series, act like which operation?",
+      "correct": "AND",
+      "distractors": [
+        "OR",
+        "NOT",
+        "XOR"
+      ],
+      "order": [
+        "c",
+        "d2",
+        "d0",
+        "d1"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "A lamp is wired with two switches side by side, in parallel. One switch is closed and the other is open. What happens?",
+      "correct": "The lamp is on, because switches in parallel act like OR",
+      "distractors": [
+        "The lamp is off, because both switches must be closed",
+        "The lamp is off, because parallel switches act like AND",
+        "The lamp flickers, because the switches disagree"
+      ],
+      "order": [
+        "d0",
+        "d2",
+        "c",
+        "d1"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "Which statement best describes how Boole's and Shannon's work are connected?",
+      "correct": "Boole created the math of true and false, and decades later Shannon showed switch circuits could carry it out, linking that math to real machines",
+      "distractors": [
+        "Boole built the first electronic computer, and Shannon wrote a thesis explaining how it worked",
+        "Boole and Shannon worked together at MIT in 1937",
+        "Shannon invented the algebra of true and false, and Boole later used it to design circuits"
+      ],
+      "order": [
+        "d2",
+        "c",
+        "d1",
+        "d0"
+      ],
+      "correctLetter": "B"
+    }
+  ]
+}

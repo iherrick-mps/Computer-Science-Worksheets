@@ -1,0 +1,94 @@
+{
+  "id": "electricity-circuits-03",
+  "set": "electricity-circuits",
+  "setTitle": "Electricity & Circuits",
+  "number": 3,
+  "title": "Worksheet 3: Current: How Much Flows",
+  "topic": "Current: How Much Flows",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "Electric current is how much electric charge flows past a point in a circuit each second. In the hose comparison, if voltage is the water pressure, current is the amount of water actually flowing through the hose. Current is measured in amperes, usually shortened to amps and written A. Small circuits use only a tiny part of an amp, so we often measure them in milliamps, written mA, where 1,000 milliamps equal 1 amp. For example, when students in TinkerCAD connect a 9V battery, a 470 ohm resistor and an LED in one loop, the meter reads about 15 mA, which is only 0.015 amps. Be careful not to mix up units: milliamps measure current, the flow, while ohms measure resistance, which is something different. In a single loop with no branches, the current is the same everywhere in the loop, so the amount of charge flowing out of the battery is the same amount that flows through the resistor, through the LED and back into the battery. None of it is used up along the way.",
+  "questions": [
+    {
+      "text": "According to the paragraph, electric current is:",
+      "correct": "How much electric charge flows past a point each second",
+      "distractors": [
+        "The push that a battery gives",
+        "How much a part blocks the flow of charge",
+        "The amount of heat in a wire"
+      ],
+      "order": [
+        "d0",
+        "d1",
+        "d2",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "How many milliamps equal 1 amp?",
+      "correct": "1,000",
+      "distractors": [
+        "100",
+        "10",
+        "15"
+      ],
+      "order": [
+        "d1",
+        "c",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "In the TinkerCAD loop with a 9V battery, a 470 ohm resistor and an LED, the meter reads:",
+      "correct": "About 15 mA",
+      "distractors": [
+        "About 470 mA",
+        "About 9 mA",
+        "About 15 ohms"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "c",
+        "d1"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "A student writes in her lab notes, \"My current was 470 ohms.\" Based on the paragraph, what is wrong with this?",
+      "correct": "Ohms measure resistance, not current, so the current should be written in milliamps or amps",
+      "distractors": [
+        "Nothing, because ohms and milliamps mean the same thing",
+        "The number is too small; current should be about 4,700 ohms",
+        "Current should be measured in volts instead"
+      ],
+      "order": [
+        "c",
+        "d0",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "In a single loop with a battery, a resistor and an LED, a meter between the battery and the resistor reads 15 mA. What would a meter read between the LED and the battery, on the way back?",
+      "correct": "About 15 mA, because current is the same everywhere in a single loop and none of it is used up",
+      "distractors": [
+        "Less than 15 mA, because the resistor and LED used up some of the current",
+        "0 mA, because the LED used up all of the current to make light",
+        "More than 15 mA, because current speeds up as it returns to the battery"
+      ],
+      "order": [
+        "d1",
+        "d2",
+        "c",
+        "d0"
+      ],
+      "correctLetter": "C"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "binary-15",
+  "set": "binary",
+  "setTitle": "Binary: Counting Like a Computer",
+  "number": 15,
+  "title": "Worksheet 15: Gottfried Leibniz and the Binary System",
+  "topic": "Gottfried Leibniz and the Binary System",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "Gottfried Wilhelm Leibniz was a German mathematician and thinker who lived from 1646 to 1716. He is famous for helping invent calculus, and he also built a mechanical calculating machine. In 1703 he published a paper called \"Explanation of Binary Arithmetic,\" in which he showed how every number can be written with only the digits 0 and 1. He showed that the places double as you move left, 1, 2, 4, 8, 16 and so on, and he explained how to add, subtract, multiply and divide in binary. Leibniz was also struck that the patterns of broken and solid lines in the I Ching, an ancient Chinese book, could be read like binary numbers, which he learned about through letters from a missionary in China. Leibniz did not build an electronic computer; those came more than two hundred years later, in the 1940s. But the system he explained is the same one a 4-switch logic.ly counter uses today, where 1001 means the 8s place and the 1s place are on, so 8 + 1 = 9.",
+  "questions": [
+    {
+      "text": "In what year did Leibniz publish his paper on binary arithmetic?",
+      "correct": "1703",
+      "distractors": [
+        "1646",
+        "1716",
+        "1946"
+      ],
+      "order": [
+        "d0",
+        "d1",
+        "d2",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "According to the paper, every number can be written using which digits?",
+      "correct": "Only 0 and 1",
+      "distractors": [
+        "0 through 9",
+        "0 through F",
+        "Only 1 and 2"
+      ],
+      "order": [
+        "c",
+        "d1",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "Which ancient Chinese book did Leibniz think could be read like binary numbers?",
+      "correct": "The I Ching",
+      "distractors": [
+        "Explanation of Binary Arithmetic",
+        "A book about calculus",
+        "A missionary's diary"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "c",
+        "d1"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "Using Leibniz's doubling places (1, 2, 4, 8, 16), how would the number 20 be written in binary?",
+      "correct": "10100, because the 16s place and the 4s place are on, so 16 + 4 = 20",
+      "distractors": [
+        "00101, because the places are counted starting from the left",
+        "11000, because the 16s place and the 8s place are on",
+        "20, because Leibniz used the digits 0 through 9"
+      ],
+      "order": [
+        "d0",
+        "c",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "A student writes, \"Leibniz invented the computer in 1703.\" Which judgment is best supported by the paragraph?",
+      "correct": "Not accurate: in 1703 he published a paper explaining binary numbers, but electronic computers came more than two hundred years later, though they use the system he explained",
+      "distractors": [
+        "Accurate: his 1703 paper described how to build an electronic computer",
+        "Not accurate: he never worked with numbers, only with Chinese books",
+        "Accurate: his mechanical calculating machine was the first electronic computer"
+      ],
+      "order": [
+        "d1",
+        "c",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "B"
+    }
+  ]
+}

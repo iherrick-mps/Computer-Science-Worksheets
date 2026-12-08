@@ -1,0 +1,94 @@
+{
+  "id": "logic-04",
+  "set": "logic",
+  "setTitle": "Logic & Logic Gates",
+  "number": 4,
+  "title": "Worksheet 4: The AND Gate",
+  "topic": "The AND Gate",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "An AND gate has two inputs, usually called A and B, and one output. Its rule is strict: the output is on only when input A and input B are both on. If even one input is off, the output is off. Its truth table has four rows. A off and B off gives off. A off and B on gives off. A on and B off gives off. A on and B on gives on. Only one of the four rows turns the output on. In logic.ly you can test this with two switches wired into an AND gate and a bulb on the output; the bulb lights only after you have clicked both switches on. A good everyday example is a microwave oven, which should heat only when the door is closed and the start button is pressed. If the door is open, pressing start does nothing, and if the door is closed but nobody presses start, nothing happens either. Some machines use the AND idea for safety, like a factory press that runs only when a worker presses two separate buttons, one with each hand.",
+  "questions": [
+    {
+      "text": "When is the output of an AND gate on?",
+      "correct": "Only when both inputs are on",
+      "distractors": [
+        "When at least one input is on",
+        "When both inputs are off",
+        "When exactly one input is on"
+      ],
+      "order": [
+        "d2",
+        "d1",
+        "d0",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "How many of the four rows in an AND gate's truth table turn the output on?",
+      "correct": "One",
+      "distractors": [
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "order": [
+        "d0",
+        "c",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "In the microwave example, what two things must both be true for it to heat?",
+      "correct": "The door is closed and the start button is pressed",
+      "distractors": [
+        "The door is open and the start button is pressed",
+        "The door is closed or the start button is pressed",
+        "The door is open and nobody presses start"
+      ],
+      "order": [
+        "d1",
+        "d2",
+        "c",
+        "d0"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "An alarm rings when a motion sensor (A) AND an \"armed\" switch (B) are both on. The sensor detects motion, but the armed switch is off. What happens?",
+      "correct": "The alarm stays silent, because B is off",
+      "distractors": [
+        "The alarm rings, because motion was detected",
+        "The alarm rings, because one input being on is enough",
+        "The alarm rings at half volume"
+      ],
+      "order": [
+        "c",
+        "d2",
+        "d0",
+        "d1"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "Why does the factory press use an AND rule with two buttons, one for each hand?",
+      "correct": "Because it runs only when both buttons are pressed, the worker's two hands must be on the buttons and not under the press",
+      "distractors": [
+        "Because either button alone can start the press, which makes the work faster",
+        "Because pressing both buttons at once turns the press off",
+        "Because an AND gate makes the press push harder"
+      ],
+      "order": [
+        "d0",
+        "c",
+        "d2",
+        "d1"
+      ],
+      "correctLetter": "B"
+    }
+  ]
+}

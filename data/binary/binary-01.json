@@ -1,0 +1,94 @@
+{
+  "id": "binary-01",
+  "set": "binary",
+  "setTitle": "Binary: Counting Like a Computer",
+  "number": 1,
+  "title": "Worksheet 1: Bits and Bytes",
+  "topic": "Bits and Bytes",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "A bit is the smallest piece of information a computer can store, and it can only be a 0 or a 1. The word bit is short for binary digit. You can think of a bit as a single switch: off means 0 and on means 1. In logic.ly, a counter built from 4 switches holds 4 bits, and each switch has its own place. The switches are labeled 8, 4, 2 and 1, so they are the 8s place, the 4s place, the 2s place and the 1s place. A group of 8 bits is called a byte. So two of those 4-switch counters side by side would hold 8 bits, which is exactly 1 byte. Bytes are used to measure how much a computer can store. A kilobyte is about one thousand bytes, and a megabyte is about one million bytes. One bit alone says very little, but many bits together can store numbers, letters, pictures and sounds.",
+  "questions": [
+    {
+      "text": "According to the paragraph, what is a bit?",
+      "correct": "The smallest piece of information a computer can store, either a 0 or a 1",
+      "distractors": [
+        "A group of 8 switches",
+        "Any number from 0 to 9",
+        "About one thousand bytes"
+      ],
+      "order": [
+        "d1",
+        "c",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "How many bits make one byte?",
+      "correct": "8",
+      "distractors": [
+        "4",
+        "2",
+        "16"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "d1",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "The word bit is short for:",
+      "correct": "Binary digit",
+      "distractors": [
+        "Byte digit",
+        "Big information",
+        "Basic integer"
+      ],
+      "order": [
+        "c",
+        "d0",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "A student lines up three of the 4-switch counters side by side. Using the paragraph, how many bits do they hold, and how does that compare to bytes?",
+      "correct": "12 bits, which is 1 full byte with 4 bits left over",
+      "distractors": [
+        "12 bytes, because each switch holds one byte",
+        "3 bits, one for each counter",
+        "16 bits, which is exactly 2 bytes"
+      ],
+      "order": [
+        "d1",
+        "d2",
+        "c",
+        "d0"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "A classmate says, \"A 4-switch counter holds one byte, because one of its switches is labeled 8.\" Which response is best supported by the paragraph?",
+      "correct": "That is wrong: the label 8 names the 8s place, but the counter has only 4 switches, so it holds 4 bits, which is half a byte",
+      "distractors": [
+        "That is right, because the label 8 means the counter holds 8 bits",
+        "That is wrong, because a byte is about one thousand bits",
+        "That is right, because any group of switches is called a byte"
+      ],
+      "order": [
+        "d2",
+        "c",
+        "d0",
+        "d1"
+      ],
+      "correctLetter": "B"
+    }
+  ]
+}

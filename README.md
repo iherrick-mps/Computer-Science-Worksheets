@@ -3,7 +3,7 @@
 Printable computer science worksheets for Robotics & Coding, stored as JSON and
 published with GitHub Pages.
 
-**210 worksheets across 14 sets.** Each worksheet is one self-contained page: a
+**255 worksheets across 17 sets.** Each worksheet is one self-contained page: a
 reading passage followed by five multiple-choice questions answerable from that
 passage alone. Built for students who need off-Chromebook work.
 
@@ -28,6 +28,9 @@ passage alone. Built for students who need off-Chromebook work.
 | Data Structures & Variables | 15 | Types, strings, lists, dictionaries, tuples |
 | Loops | 15 | Tiered: Q1–3 recall, Q4–5 applied reasoning |
 | Software Design Patterns | 15 | Singleton, Factory, Observer, Strategy, MVC, anti-patterns; tiered like Loops |
+| Electricity & Circuits | 15 | Voltage, current, resistance, series/parallel, LEDs, multimeters, breadboards; tiered |
+| Logic & Logic Gates | 15 | NOT, AND, OR, truth tables, XOR, NAND/NOR, half and full adders; tiered |
+| Binary: Counting Like a Computer | 15 | Place value, reading/writing binary, hexadecimal, carries, bytes; tiered |
 
 ## Publishing it
 

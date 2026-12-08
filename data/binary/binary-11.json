@@ -1,0 +1,94 @@
+{
+  "id": "binary-11",
+  "set": "binary",
+  "setTitle": "Binary: Counting Like a Computer",
+  "number": 11,
+  "title": "Worksheet 11: One Hex Digit Equals Four Bits",
+  "topic": "One Hex Digit Equals Four Bits",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "Four bits can make 16 different patterns, from 0000 to 1111, and hex has exactly 16 digits, from 0 to F. That match means one hex digit always stands for exactly four bits. To turn a long binary number into hex, split it into groups of four bits, starting from the right, and change each group into one hex digit. For example, take the byte 10111100. Split it into 1011 and 1100. In 1011, the 8s place, the 2s place and the 1s place are on, so 8 + 2 + 1 = 11, which is B. In 1100, the 8s place and the 4s place are on, so 8 + 4 = 12, which is C. So 10111100 in hex is BC. Eight binary digits became just two hex digits, which is easier to read and copy without mistakes. Going the other way works too: each hex digit turns back into its own group of four bits, so the hex number 2F becomes 0010 and 1111, or 00101111.",
+  "questions": [
+    {
+      "text": "How many bits does one hex digit stand for?",
+      "correct": "Four",
+      "distractors": [
+        "Eight",
+        "Two",
+        "Sixteen"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "d1",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "What is the first step in turning a long binary number into hex?",
+      "correct": "Split it into groups of four bits, starting from the right",
+      "distractors": [
+        "Add up every 1 in the whole number",
+        "Split it into groups of two bits, starting from the left",
+        "Change every 1 into the letter F"
+      ],
+      "order": [
+        "d0",
+        "d1",
+        "c",
+        "d2"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "What is 10111100 written in hex?",
+      "correct": "BC",
+      "distractors": [
+        "CB",
+        "B12",
+        "AC"
+      ],
+      "order": [
+        "c",
+        "d1",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "Using the paragraph's method, what is 11011010 written in hex?",
+      "correct": "DA, because 1101 is 8 + 4 + 1 = 13 (D) and 1010 is 8 + 2 = 10 (A)",
+      "distractors": [
+        "AD, because the right-hand group is written first",
+        "BA, because 1101 is 8 + 2 + 1 = 11 (B) and 1010 is 10 (A)",
+        "1310, because 1101 is 13 and 1010 is 10"
+      ],
+      "order": [
+        "d2",
+        "c",
+        "d0",
+        "d1"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "A student turns the hex number 3A back into binary and writes 1100 1010. Which judgment is best supported by the paragraph?",
+      "correct": "Not quite: 3 means the 2s place and the 1s place are on (2 + 1 = 3), so its group is 0011, making 3A equal to 00111010",
+      "distractors": [
+        "Correct: 1100 means 3, because two places are on",
+        "Not quite: A means 1, so 3A should be 0011 0001",
+        "Not quite: each hex digit needs eight bits, so 3A needs sixteen bits"
+      ],
+      "order": [
+        "c",
+        "d0",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "A"
+    }
+  ]
+}

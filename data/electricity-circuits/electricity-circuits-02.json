@@ -1,0 +1,94 @@
+{
+  "id": "electricity-circuits-02",
+  "set": "electricity-circuits",
+  "setTitle": "Electricity & Circuits",
+  "number": 2,
+  "title": "Worksheet 2: Voltage: The Push",
+  "topic": "Voltage: The Push",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "Voltage is the push that makes electric charge move through a circuit. It is measured in units called volts, written with the letter V. A helpful way to picture voltage is a garden hose: voltage is like the water pressure, the force that pushes water through the hose. More pressure pushes water harder, and more voltage pushes charge harder. A battery provides voltage because its two ends, called terminals, are different from each other: one is the positive terminal (+) and the other is the negative terminal (-). The voltage is the difference in push between those two terminals. A small AA battery provides about 1.5 volts, while the rectangular 9V battery used in TinkerCAD Circuits provides about 9 volts, which is six times as much push. Voltage on its own does not move anything. Just as a hose with pressure but a closed nozzle sprays no water, a battery sitting on a table has voltage but sends no current until a complete path connects its two terminals.",
+  "questions": [
+    {
+      "text": "According to the paragraph, voltage is:",
+      "correct": "The push that makes electric charge move through a circuit",
+      "distractors": [
+        "The amount of charge stored inside a wire",
+        "How much a part blocks the flow of charge",
+        "How hot a battery gets"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "c",
+        "d1"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "Voltage is measured in:",
+      "correct": "Volts (V)",
+      "distractors": [
+        "Ohms",
+        "Milliamps (mA)",
+        "Watts"
+      ],
+      "order": [
+        "c",
+        "d0",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "In the garden hose comparison, voltage is like:",
+      "correct": "The water pressure",
+      "distractors": [
+        "The length of the hose",
+        "The amount of water in a bucket",
+        "The color of the hose"
+      ],
+      "order": [
+        "d1",
+        "c",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "A toy needs about 3 volts of push. Using the paragraph's numbers, how many AA batteries' worth of push is that?",
+      "correct": "2, because each AA battery gives about 1.5 volts",
+      "distractors": [
+        "3, because the toy needs 3 volts",
+        "6, because a 9V battery is six times an AA",
+        "1, because one battery is always enough"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "d1",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "A 9V battery sits alone in a drawer, not touching any wires. Which statement best fits the paragraph?",
+      "correct": "It still has about 9 volts but sends no current, because no complete path connects its two terminals",
+      "distractors": [
+        "It has 0 volts, because voltage only exists while current is flowing",
+        "It sends a small current into the drawer, because 9 volts always pushes charge somewhere",
+        "It slowly becomes a 1.5 volt battery, because unused voltage leaks away"
+      ],
+      "order": [
+        "d0",
+        "c",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "B"
+    }
+  ]
+}

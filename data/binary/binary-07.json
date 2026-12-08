@@ -1,0 +1,94 @@
+{
+  "id": "binary-07",
+  "set": "binary",
+  "setTitle": "Binary: Counting Like a Computer",
+  "number": 7,
+  "title": "Worksheet 7: Counting from 0 to 15",
+  "topic": "Counting from 0 to 15",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "With 4 switches, a binary counter can show 16 different numbers, from 0000 (0) to 1111 (15). Counting up works like a car's mileage counter. To add 1, look at the 1s place. If it is 0, change it to 1 and stop. If it is 1, change it to 0 and carry 1 to the next place to the left, then use the same rule there. For example, 0011 is 3. Adding 1 turns the 1s place to 0 and carries to the 2s place, which is also 1, so it turns to 0 and carries again to the 4s place, which becomes 1. The result is 0100, which is 4. The count goes 0000, 0001, 0010, 0011, 0100, 0101, 0110, 0111, 1000, and so on up to 1111. On the logic.ly 4-Bit Digit display, 0 to 9 appear as numbers and 10 to 15 appear as the letters A to F, so 1010 shows A and 1111 shows F. At 1111 every switch is on, so 8 + 4 + 2 + 1 = 15.",
+  "questions": [
+    {
+      "text": "How many different numbers can a 4-switch binary counter show?",
+      "correct": "16, from 0 to 15",
+      "distractors": [
+        "15, from 1 to 15",
+        "4, one for each switch",
+        "10, from 0 to 9"
+      ],
+      "order": [
+        "d1",
+        "d2",
+        "d0",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "What does the 4-Bit Digit display show for 1111?",
+      "correct": "F",
+      "distractors": [
+        "A",
+        "E",
+        "11"
+      ],
+      "order": [
+        "c",
+        "d2",
+        "d0",
+        "d1"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "In the count, which number comes right after 0011?",
+      "correct": "0100",
+      "distractors": [
+        "0012",
+        "0111",
+        "1100"
+      ],
+      "order": [
+        "d0",
+        "d1",
+        "c",
+        "d2"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "Using the counting rule, what comes right after 0111 (which is 7)?",
+      "correct": "1000, which is 8: the 1s, 2s and 4s places all change to 0 and the carry turns on the 8s place",
+      "distractors": [
+        "0112, because you just add 1 to the last digit",
+        "1111, because every switch turns on",
+        "0110, because the 1s place turns off and nothing is carried"
+      ],
+      "order": [
+        "d1",
+        "c",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "A student says a 4-switch counter can count up to 16 because it can show 16 different numbers. Which response is best supported by the paragraph?",
+      "correct": "The largest number is 15, because the 16 numbers start at 0, and 1111 means 8 + 4 + 2 + 1 = 15",
+      "distractors": [
+        "The student is right, because 1111 means the 16s place is on",
+        "The largest number is 4, because there are only 4 switches",
+        "The student is right, because 1111 has four 1s and 4 x 4 = 16"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "c",
+        "d1"
+      ],
+      "correctLetter": "C"
+    }
+  ]
+}

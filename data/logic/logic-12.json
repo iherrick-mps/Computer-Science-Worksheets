@@ -1,0 +1,94 @@
+{
+  "id": "logic-12",
+  "set": "logic",
+  "setTitle": "Logic & Logic Gates",
+  "number": 12,
+  "title": "Worksheet 12: Reading Gate Symbols",
+  "topic": "Reading Gate Symbols",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "Circuit diagrams use a standard shape for each gate, and logic.ly uses these same shapes. Inputs enter on the left and the output leaves on the right. An AND gate looks like the letter D: a flat back and a round front. An OR gate has a curved back and a pointed front, a bit like a shield turned on its side. A NOT gate is a triangle pointing right with a small circle at its tip. That small circle, called a bubble, is the key: a bubble on a gate's output means NOT, so the output is flipped. A NAND gate is the AND shape with a bubble on its output, and a NOR gate is the OR shape with a bubble on its output. An XOR gate looks like an OR gate with an extra curved line drawn just behind its curved back. Remember that AND is on only when both inputs are on, and OR is on when at least one input is on. When reading a diagram, first find the body shape, then check for a bubble, then check for the extra curved line.",
+  "questions": [
+    {
+      "text": "What does an AND gate symbol look like?",
+      "correct": "The letter D, with a flat back and a round front",
+      "distractors": [
+        "A curved back and a pointed front",
+        "A triangle with a small circle at its tip",
+        "A square with a line through it"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "d1",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "What does a small circle, or bubble, on a gate's output mean?",
+      "correct": "NOT, so the output is flipped",
+      "distractors": [
+        "The gate has three inputs",
+        "The gate is turned off",
+        "The output is doubled"
+      ],
+      "order": [
+        "c",
+        "d0",
+        "d2",
+        "d1"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "How does an XOR symbol differ from an OR symbol?",
+      "correct": "It has an extra curved line drawn just behind its curved back",
+      "distractors": [
+        "It has a bubble on its output",
+        "It has a flat back instead of a curved one",
+        "It is drawn as a triangle"
+      ],
+      "order": [
+        "d2",
+        "c",
+        "d1",
+        "d0"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "A symbol has a curved back, a pointed front, and a bubble on its output, with no extra curved line. Which gate is it?",
+      "correct": "NOR",
+      "distractors": [
+        "NAND",
+        "XOR",
+        "OR"
+      ],
+      "order": [
+        "d0",
+        "d1",
+        "c",
+        "d2"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "A student sees a D-shaped symbol with a bubble on its output and says, \"This is on only when both inputs are on.\" Is the student right?",
+      "correct": "No, because a D shape with a bubble is NAND, a flipped AND, so it is off when both inputs are on",
+      "distractors": [
+        "Yes, because the D shape always means AND, and the bubble does not change the output",
+        "No, because it is a NOR gate, which is on only when both inputs are off",
+        "Yes, because a bubble only shows that the gate is a different color"
+      ],
+      "order": [
+        "d1",
+        "c",
+        "d2",
+        "d0"
+      ],
+      "correctLetter": "B"
+    }
+  ]
+}

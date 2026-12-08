@@ -1,0 +1,94 @@
+{
+  "id": "logic-06",
+  "set": "logic",
+  "setTitle": "Logic & Logic Gates",
+  "number": 6,
+  "title": "Worksheet 6: Truth Tables",
+  "topic": "Truth Tables",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "A truth table is a chart that lists every possible combination of inputs and the output a circuit gives for each one. With two inputs, A and B, there are exactly four combinations, and it helps to always write them in the same order by counting up in binary: 00, 01, 10, 11. That means A off and B off first, then A off and B on, then A on and B off, and last both on. The output column is then filled in row by row. For an AND gate, the output column reads 0, 0, 0, 1. For an OR gate, it reads 0, 1, 1, 1. Because the inputs are always listed in the same order, you can identify a gate just from its output column. Truth tables are useful because they leave nothing out: once a table is complete, you know exactly how the circuit behaves for every setting of its switches. Two circuits that look different but have identical output columns behave the same way and can replace each other.",
+  "questions": [
+    {
+      "text": "According to the paragraph, a truth table is:",
+      "correct": "A chart that lists every possible combination of inputs and the output for each one",
+      "distractors": [
+        "A chart that lists only the rows where the output is on",
+        "A list of true facts about computers",
+        "A drawing that shows where each wire goes"
+      ],
+      "order": [
+        "d1",
+        "d2",
+        "c",
+        "d0"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "How many input combinations are there with two inputs?",
+      "correct": "Four",
+      "distractors": [
+        "Two",
+        "Three",
+        "Eight"
+      ],
+      "order": [
+        "d2",
+        "d0",
+        "d1",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "For an AND gate, what does the output column read, using the paragraph's row order?",
+      "correct": "0, 0, 0, 1",
+      "distractors": [
+        "0, 1, 1, 1",
+        "1, 1, 1, 0",
+        "1, 0, 0, 0"
+      ],
+      "order": [
+        "c",
+        "d0",
+        "d2",
+        "d1"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "A mystery gate with two inputs has the output column 0, 1, 1, 1 in the paragraph's row order. Which gate is it?",
+      "correct": "An OR gate",
+      "distractors": [
+        "An AND gate",
+        "A NOT gate",
+        "It cannot be identified from its output column"
+      ],
+      "order": [
+        "d2",
+        "c",
+        "d1",
+        "d0"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "Circuit X uses three gates and Circuit Y uses one gate, but both have the output column 0, 0, 0, 1. What does the paragraph let you conclude?",
+      "correct": "They behave the same for every switch setting, so either can replace the other, because identical output columns mean identical behavior",
+      "distractors": [
+        "Circuit X behaves differently, because it has more gates",
+        "Circuit X is the correct one, because more gates means more accurate answers",
+        "They match only in the row where both switches are on"
+      ],
+      "order": [
+        "d0",
+        "d1",
+        "d2",
+        "c"
+      ],
+      "correctLetter": "D"
+    }
+  ]
+}

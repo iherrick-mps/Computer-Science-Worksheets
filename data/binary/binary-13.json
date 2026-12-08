@@ -1,0 +1,94 @@
+{
+  "id": "binary-13",
+  "set": "binary",
+  "setTitle": "Binary: Counting Like a Computer",
+  "number": 13,
+  "title": "Worksheet 13: What One Byte Can Hold (0 to 255)",
+  "topic": "What One Byte Can Hold (0 to 255)",
+  "readingLevel": "Standard (grades 6-8)",
+  "tiered": true,
+  "directions": "Read the paragraph below carefully. Then answer all questions using ONLY the information in the paragraph. Circle the letter of the best answer.",
+  "paragraph": "One byte is 8 bits, so it has 8 places. From right to left they are the 1s, 2s, 4s, 8s, 16s, 32s, 64s and 128s places, each worth two times the place to its right. When every bit is off, 00000000, the byte holds 0. When every bit is on, 11111111, it holds 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 = 255. So one byte can hold any whole number from 0 to 255, which is 256 different values. Notice that 255 is one less than 256, the value the next place would have. Reading a byte uses the same method as reading 4 bits: name the places that are on and add them. For example, 01000001 has the 64s place and the 1s place on, so 64 + 1 = 65. Because a byte stops at 255, a number like 300 does not fit in one byte, so a computer must use two bytes to store it.",
+  "questions": [
+    {
+      "text": "What range of whole numbers can one byte hold?",
+      "correct": "0 to 255",
+      "distractors": [
+        "0 to 15",
+        "1 to 256",
+        "0 to 8"
+      ],
+      "order": [
+        "d1",
+        "d2",
+        "c",
+        "d0"
+      ],
+      "correctLetter": "C"
+    },
+    {
+      "text": "What is the leftmost place in a byte?",
+      "correct": "The 128s place",
+      "distractors": [
+        "The 8s place",
+        "The 256s place",
+        "The 1s place"
+      ],
+      "order": [
+        "c",
+        "d2",
+        "d0",
+        "d1"
+      ],
+      "correctLetter": "A"
+    },
+    {
+      "text": "What number does 11111111 stand for?",
+      "correct": "255",
+      "distractors": [
+        "256",
+        "8",
+        "128"
+      ],
+      "order": [
+        "d0",
+        "c",
+        "d1",
+        "d2"
+      ],
+      "correctLetter": "B"
+    },
+    {
+      "text": "Using the paragraph's method, what number does the byte 10000010 stand for?",
+      "correct": "130, because the 128s place and the 2s place are on, so 128 + 2 = 130",
+      "distractors": [
+        "65, because the 64s place and the 1s place are on, so 64 + 1 = 65",
+        "2, because two places are on",
+        "10, because the 8s place and the 2s place are on, so 8 + 2 = 10"
+      ],
+      "order": [
+        "d1",
+        "d2",
+        "d0",
+        "c"
+      ],
+      "correctLetter": "D"
+    },
+    {
+      "text": "A game keeps a player's score in one byte. The score is 255, and the player earns 1 more point. Which conclusion is best supported by the paragraph?",
+      "correct": "The new score, 256, does not fit in one byte, because 11111111 (255) is the largest number a byte can hold, so the game would need a second byte",
+      "distractors": [
+        "The score becomes 256 with no problem, because a byte holds 256 different values",
+        "The score becomes 11111112, because you add 1 to the last digit",
+        "The byte adds a 256s place by itself, so nothing needs to change"
+      ],
+      "order": [
+        "d2",
+        "c",
+        "d0",
+        "d1"
+      ],
+      "correctLetter": "B"
+    }
+  ]
+}
